@@ -1,0 +1,137 @@
+﻿2026-11-28T18:58:07.7427620Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-11-28T18:58:07.7428370Z with:
+2026-11-28T18:58:07.7428774Z   persist-credentials: false
+2026-11-28T18:58:07.7429390Z   sparse-checkout: .github
+.agents
+.claude
+.codex
+.gemini
+.pi
+
+2026-11-28T18:58:07.7430072Z   sparse-checkout-cone-mode: true
+2026-11-28T18:58:07.7430568Z   fetch-depth: 1
+2026-11-28T18:58:07.7431076Z   repository: hannahandgithub/InventTestAgentWorkflows
+2026-11-28T18:58:07.7435124Z   token: ***
+2026-11-28T18:58:07.7435545Z   ssh-strict: true
+2026-11-28T18:58:07.7435972Z   ssh-user: git
+2026-11-28T18:58:07.7436368Z   clean: true
+2026-11-28T18:58:07.7436766Z   fetch-tags: false
+2026-11-28T18:58:07.7437192Z   show-progress: true
+2026-11-28T18:58:07.7437617Z   lfs: false
+2026-11-28T18:58:07.7438009Z   submodules: false
+2026-11-28T18:58:07.7438431Z   set-safe-directory: true
+2026-11-28T18:58:07.7438920Z   allow-unsafe-pr-checkout: false
+2026-11-28T18:58:07.7439403Z env:
+2026-11-28T18:58:07.7439795Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:07.7440324Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:07.7440837Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:07.7442308Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:07.7443761Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:07.7458032Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:07.7458580Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:07.7459150Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:07.7459742Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:07.7460278Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:07.7460793Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:07.7461357Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:07.7462031Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:07.7462636Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:07.7463192Z ##[endgroup]
+2026-11-28T18:58:07.8806694Z Syncing repository: hannahandgithub/InventTestAgentWorkflows
+2026-11-28T18:58:07.8807935Z ##[group]Getting Git version info
+2026-11-28T18:58:07.8808792Z Working directory is '/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows'
+2026-11-28T18:58:07.8809947Z [command]/usr/bin/git version
+2026-11-28T18:58:07.9020274Z git version 2.56.1
+2026-11-28T18:58:07.9059685Z ##[endgroup]
+2026-11-28T18:58:07.9082942Z Temporarily overriding HOME='/home/runner/work/_temp/8e610646-edcf-4418-809e-c88a48cc4aa4' before making global git config changes
+2026-11-28T18:58:07.9086107Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T18:58:07.9095774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows
+2026-11-28T18:58:07.9146990Z Deleting the contents of '/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows'
+2026-11-28T18:58:07.9155190Z ##[group]Determining repository object format
+2026-11-28T18:58:07.9156392Z ##[endgroup]
+2026-11-28T18:58:07.9157296Z ##[group]Initializing the repository
+2026-11-28T18:58:07.9162597Z [command]/usr/bin/git init /home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows
+2026-11-28T18:58:07.9312838Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-28T18:58:07.9318775Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-28T18:58:07.9323082Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-28T18:58:07.9327560Z hint: call:
+2026-11-28T18:58:07.9330822Z hint:
+2026-11-28T18:58:07.9335119Z hint: 	git config --global init.defaultBranch <name>
+2026-11-28T18:58:07.9339295Z hint:
+2026-11-28T18:58:07.9343680Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-28T18:58:07.9348234Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-28T18:58:07.9352305Z hint:
+2026-11-28T18:58:07.9356784Z hint: 	git branch -m <name>
+2026-11-28T18:58:07.9360169Z hint:
+2026-11-28T18:58:07.9362477Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-28T18:58:07.9384769Z Initialized empty Git repository in /home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git/
+2026-11-28T18:58:07.9404446Z [command]/usr/bin/git remote add origin https://github.com/hannahandgithub/InventTestAgentWorkflows
+2026-11-28T18:58:07.9456539Z ##[endgroup]
+2026-11-28T18:58:07.9457560Z ##[group]Disabling automatic garbage collection
+2026-11-28T18:58:07.9468048Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-28T18:58:07.9502820Z ##[endgroup]
+2026-11-28T18:58:07.9503674Z ##[group]Setting up auth
+2026-11-28T18:58:07.9541919Z Removing SSH command configuration
+2026-11-28T18:58:07.9542750Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T18:58:07.9572519Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T18:58:08.0123715Z Removing HTTP extra header
+2026-11-28T18:58:08.0128673Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T18:58:08.0167411Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T18:58:08.0358423Z Removing includeIf entries pointing to credentials config files
+2026-11-28T18:58:08.0368399Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T18:58:08.0429225Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T18:58:09.2302505Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-28T18:58:09.2306276Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git.path /home/runner/work/_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2309567Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2312713Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2315419Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2318245Z ##[endgroup]
+2026-11-28T18:58:09.2318938Z ##[group]Fetching the repository
+2026-11-28T18:58:09.2320410Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +07f150d2f94b5468beb54e1373bff3b9a9eb2598:refs/remotes/origin/main
+2026-11-28T18:58:09.2321942Z From https://github.com/hannahandgithub/InventTestAgentWorkflows
+2026-11-28T18:58:09.2322773Z  * [new ref]         07f150d2f94b5468beb54e1373bff3b9a9eb2598 -> origin/main
+2026-11-28T18:58:09.2324531Z [command]/usr/bin/git branch --list --remote origin/main
+2026-11-28T18:58:09.2325145Z   origin/main
+2026-11-28T18:58:09.2326209Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-11-28T18:58:09.2326861Z 07f150d2f94b5468beb54e1373bff3b9a9eb2598
+2026-11-28T18:58:09.2328129Z ##[endgroup]
+2026-11-28T18:58:09.2328798Z ##[group]Determining the checkout info
+2026-11-28T18:58:09.2329550Z ##[endgroup]
+2026-11-28T18:58:09.2330389Z ##[group]Setting up sparse checkout
+2026-11-28T18:58:09.2331146Z [command]/usr/bin/git sparse-checkout set .github .agents .claude .codex .gemini .pi
+2026-11-28T18:58:09.2332651Z ##[endgroup]
+2026-11-28T18:58:09.2333306Z ##[group]Checking out the ref
+2026-11-28T18:58:09.2334559Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-28T18:58:09.2335388Z Switched to a new branch 'main'
+2026-11-28T18:58:09.2335926Z branch 'main' set up to track 'origin/main'.
+2026-11-28T18:58:09.2337252Z ##[endgroup]
+2026-11-28T18:58:09.2338215Z [command]/usr/bin/git log -1 --format=%H
+2026-11-28T18:58:09.2338777Z 07f150d2f94b5468beb54e1373bff3b9a9eb2598
+2026-11-28T18:58:09.2340068Z ##[group]Removing auth
+2026-11-28T18:58:09.2340544Z Removing SSH command configuration
+2026-11-28T18:58:09.2341263Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T18:58:09.2343259Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T18:58:09.2345283Z Removing HTTP extra header
+2026-11-28T18:58:09.2346106Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T18:58:09.2348465Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T18:58:09.2350630Z Removing includeIf entries pointing to credentials config files
+2026-11-28T18:58:09.2351522Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T18:58:09.2352614Z includeif.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git.path
+2026-11-28T18:58:09.2354116Z includeif.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git/worktrees/*.path
+2026-11-28T18:58:09.2355162Z includeif.gitdir:/github/workspace/.git.path
+2026-11-28T18:58:09.2355846Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-11-28T18:58:09.2357604Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git.path
+2026-11-28T18:58:09.2358966Z /home/runner/work/_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2361360Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9cb251d4\-83d4\-4d89\-bef8\-f75767e67851\.config
+2026-11-28T18:58:09.2364696Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git/worktrees/*.path
+2026-11-28T18:58:09.2366188Z /home/runner/work/_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2368791Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9cb251d4\-83d4\-4d89\-bef8\-f75767e67851\.config
+2026-11-28T18:58:09.2371267Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-11-28T18:58:09.2372373Z /github/runner_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2374701Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9cb251d4\-83d4\-4d89\-bef8\-f75767e67851\.config
+2026-11-28T18:58:09.2377204Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-11-28T18:58:09.2378387Z /github/runner_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config
+2026-11-28T18:58:09.2380615Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9cb251d4\-83d4\-4d89\-bef8\-f75767e67851\.config
+2026-11-28T18:58:09.2383237Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T18:58:09.2385549Z Removing credentials config '/home/runner/work/_temp/git-credentials-9cb251d4-83d4-4d89-bef8-f75767e67851.config'
+2026-11-28T18:58:09.2387164Z ##[endgroup]

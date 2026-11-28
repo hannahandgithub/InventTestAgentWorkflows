@@ -1,0 +1,87 @@
+﻿2026-11-28T18:58:11.4564256Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T18:58:11.4566009Z with:
+2026-11-28T18:58:11.4567794Z   github-token: no-authentication
+2026-11-28T18:58:11.4581980Z   script: const promptEnvironment = new Set(["GH_AW_ACTIONS_DIR","GH_AW_EXPR_76DF9333","GH_AW_EXPR_77C1A4D2","GH_AW_EXPR_7C248226","GH_AW_EXPR_C19C384F","GH_AW_GITHUB_ACTOR","GH_AW_GITHUB_REPOSITORY","GH_AW_GITHUB_RUN_ID","GH_AW_GITHUB_WORKSPACE","GH_AW_PROMPT","GH_AW_PROMPT_CONFIG","GH_AW_PROMPT_CONTENT_0000","GH_AW_PROMPT_CONTENT_0001","GH_AW_PROMPT_CONTENT_0002","GH_AW_PROMPT_CONTENT_0003","GH_AW_PROMPT_CONTENT_0004","GH_AW_PROMPT_CONTENT_0005","GH_AW_PROMPT_CONTENT_0006","GH_AW_SAFE_OUTPUTS","GITHUB_ACTION","GITHUB_ACTOR","GITHUB_API_URL","GITHUB_EVENT_NAME","GITHUB_EVENT_PATH","GITHUB_GRAPHQL_URL","GITHUB_JOB","GITHUB_OUTPUT","GITHUB_REF","GITHUB_REPOSITORY","GITHUB_RUN_ATTEMPT","GITHUB_RUN_ID","GITHUB_RUN_NUMBER","GITHUB_SERVER_URL","GITHUB_SHA","GITHUB_STEP_SUMMARY","GITHUB_WORKFLOW","GITHUB_WORKSPACE","PATH","RUNNER_ARCH","RUNNER_OS","RUNNER_TEMP"]);
+for (const name of Object.keys(process.env)) {
+  if (!promptEnvironment.has(name)) delete process.env[name];
+}
+global.core = core;
+global.context = context;
+const { main } = require(process.env.GH_AW_ACTIONS_DIR + '/create_prompt.cjs');
+await main(core);
+
+2026-11-28T18:58:11.4596883Z   debug: false
+2026-11-28T18:58:11.4597815Z   user-agent: actions/github-script
+2026-11-28T18:58:11.4598936Z   result-encoding: json
+2026-11-28T18:58:11.4599865Z   retries: 0
+2026-11-28T18:58:11.4600819Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T18:58:11.4602022Z env:
+2026-11-28T18:58:11.4602848Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:11.4604081Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:11.4605201Z   OTEL_SERVICE_NAME: 
+2026-11-28T18:58:11.4606170Z   OTEL_RESOURCE_ATTRIBUTES: 
+2026-11-28T18:58:11.4607206Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:11.4608259Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:11.4609262Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:11.4610308Z   GH_AW_OTLP_ENDPOINTS: 
+2026-11-28T18:58:11.4611288Z   GH_AW_OTLP_IF_MISSING: 
+2026-11-28T18:58:11.4612283Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:11.4613360Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:11.4614710Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:11.4616170Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:11.4617467Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:11.4618808Z   GH_AW_ACTIONS_DIR: /home/runner/work/_temp/gh-aw/actions
+2026-11-28T18:58:11.4620116Z   GH_AW_EXPR_76DF9333: false
+2026-11-28T18:58:11.4621114Z   GH_AW_EXPR_77C1A4D2: 
+2026-11-28T18:58:11.4622057Z   GH_AW_EXPR_7C248226: false
+2026-11-28T18:58:11.4623060Z   GH_AW_EXPR_C19C384F: false
+2026-11-28T18:58:11.4624239Z   GH_AW_GITHUB_ACTOR: hannahandgithub
+2026-11-28T18:58:11.4625679Z   GH_AW_GITHUB_REPOSITORY: hannahandgithub/InventTestAgentWorkflows
+2026-11-28T18:58:11.4627160Z   GH_AW_GITHUB_RUN_ID: 46178628235
+2026-11-28T18:58:11.4628896Z   GH_AW_GITHUB_WORKSPACE: /home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows
+2026-11-28T18:58:11.4631228Z   GH_AW_PROMPT: /home/runner/work/_temp/gh-aw/aw-prompts/prompt.txt
+2026-11-28T18:58:11.4641769Z   GH_AW_PROMPT_CONFIG: {"items":[{"content_env":"GH_AW_PROMPT_CONTENT_0000"},{"file":"xpia.md"},{"file":"temp_folder_prompt.md"},{"file":"markdown.md"},{"file":"safe_outputs_mcp_transport_prompt.md"},{"file":"safe_outputs_prompt.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0001"},{"file":"safe_outputs_create_pull_request.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0002"},{"file":"mcp_cli_tools_with_safeoutputs_prompt.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0003"},{"file":"github_mcp_tools_with_safeoutputs_prompt.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0004"},{"content_env":"GH_AW_PROMPT_CONTENT_0005"},{"content_env":"GH_AW_PROMPT_CONTENT_0006"},{"author_file":".github/workflows/code-simplifier.md"}],"system_item_count":13,"author_expressions":{"github.repository":"GH_AW_GITHUB_REPOSITORY","github.workspace":"GH_AW_GITHUB_WORKSPACE"}}
+2026-11-28T18:58:11.4652209Z   GH_AW_PROMPT_CONTENT_0000: <system>
+
+2026-11-28T18:58:11.4654585Z   GH_AW_PROMPT_CONTENT_0001: <safe-output-tools>
+Tools: create_pull_request, report_missing_tool, report_missing_data, noop(max:2)
+
+2026-11-28T18:58:11.4656951Z   GH_AW_PROMPT_CONTENT_0002: </safe-output-tools>
+
+2026-11-28T18:58:11.4665613Z   GH_AW_PROMPT_CONTENT_0003: <github-context>
+{{#if __GH_AW_GITHUB_ACTOR__ }}
+- **actor**: __GH_AW_GITHUB_ACTOR__
+{{/if}}
+{{#if __GH_AW_GITHUB_REPOSITORY__ }}
+- **repository**: __GH_AW_GITHUB_REPOSITORY__
+{{/if}}
+{{#if __GH_AW_GITHUB_WORKSPACE__ }}
+- **workspace**: __GH_AW_GITHUB_WORKSPACE__
+{{/if}}
+{{#if __GH_AW_EXPR_7C248226__ }}
+- **issue-number**: #__GH_AW_EXPR_7C248226__
+{{/if}}
+{{#if __GH_AW_EXPR_C19C384F__ }}
+- **discussion-number**: #__GH_AW_EXPR_C19C384F__
+{{/if}}
+{{#if __GH_AW_EXPR_76DF9333__ }}
+- **pull-request-number**: #__GH_AW_EXPR_76DF9333__
+{{/if}}
+{{#if __GH_AW_EXPR_77C1A4D2__ }}
+- **comment-id**: __GH_AW_EXPR_77C1A4D2__
+{{/if}}
+{{#if __GH_AW_GITHUB_RUN_ID__ }}
+- **workflow-run-id**: __GH_AW_GITHUB_RUN_ID__
+{{/if}}
+</github-context>
+
+
+2026-11-28T18:58:11.4674321Z   GH_AW_PROMPT_CONTENT_0004: </system>
+
+2026-11-28T18:58:11.4675991Z   GH_AW_PROMPT_CONTENT_0005: {{#runtime-import .github/workflows/shared/formatting.md}}
+
+2026-11-28T18:58:11.4678226Z   GH_AW_PROMPT_CONTENT_0006: {{#runtime-import .github/workflows/shared/reporting.md}}
+
+2026-11-28T18:58:11.4680367Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-11-28T18:58:11.4681898Z ##[endgroup]
+2026-11-28T18:58:11.6304819Z Created prompt at /home/runner/work/_temp/gh-aw/aw-prompts/prompt.txt (24120 bytes)

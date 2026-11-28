@@ -1,0 +1,54 @@
+﻿2026-11-28T19:01:42.8010013Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T19:01:42.8010346Z with:
+2026-11-28T19:01:42.8011166Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_token_usage.cjs'));
+await main();
+
+2026-11-28T19:01:42.8013639Z   github-token: ***
+2026-11-28T19:01:42.8013828Z   debug: false
+2026-11-28T19:01:42.8014195Z   user-agent: actions/github-script
+2026-11-28T19:01:42.8014424Z   result-encoding: json
+2026-11-28T19:01:42.8014617Z   retries: 0
+2026-11-28T19:01:42.8014812Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T19:01:42.8015051Z env:
+2026-11-28T19:01:42.8015219Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:01:42.8015441Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:01:42.8015656Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:01:42.8016306Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:01:42.8017050Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:01:42.8017251Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:01:42.8017456Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:01:42.8017686Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:01:42.8017925Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:01:42.8018131Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:01:42.8018412Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:01:42.8018699Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: a771c861a3843d48
+2026-11-28T19:01:42.8018947Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892424665
+2026-11-28T19:01:42.8019206Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-11-28T19:01:42.8019475Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:42.8019763Z   GH_AW_RUNTIME_TMP_ID: 64512:4810694:1001
+2026-11-28T19:01:42.8019991Z   TMPDIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:42.8020323Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-11-28T19:01:42.8020711Z   GH_AW_TOKEN_USAGE_SUMMARY_TITLE: Threat Detection Token Usage
+2026-11-28T19:01:42.8020972Z   GH_AW_PHASE: detection
+2026-11-28T19:01:42.8021241Z   GH_AW_AGENT_USAGE_PATH: /tmp/gh-aw/threat-detection/detection_usage.json
+2026-11-28T19:01:42.8021624Z   GH_AW_AGENT_USAGE_JSONL_PATH: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-11-28T19:01:42.8021937Z   GH_AW_WRITE_EMPTY_USAGE: true
+2026-11-28T19:01:42.8022130Z ##[endgroup]
+2026-11-28T19:01:42.9039239Z Parsing token usage from 1 file(s): /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl (1483 bytes)
+2026-11-28T19:01:43.3676654Z Threat Detection Token Usage
+2026-11-28T19:01:43.3676987Z 
+2026-11-28T19:01:43.3677704Z # | Alias | Input | Output | Cache Read | Cache Write | ΔAI Credits | AI Credits | Duration 
+2026-11-28T19:01:43.3678079Z 
+2026-11-28T19:01:43.3678288Z  1 | haiku55 | 40,399 | 186 | 11,512 | 8,425 | 0.525902 | 0.525902 | 1.9s 
+2026-11-28T19:01:43.3678745Z  2 | haiku55 | 2 | 154 | 19,937 | 40,713 | 0.516213 | 1.042115 | 1.9s 
+2026-11-28T19:01:43.3679070Z  Total |  | 40,401 | 340 | 31,449 | 49,138 |  | 1.042115 | 3.8s 
+2026-11-28T19:01:43.3679239Z 
+2026-11-28T19:01:43.3679856Z Legend: `Alias` shows the model shorthand used in the table. `ΔAI Credits` is the per-request cost, and `AI Credits` is the running total mirrored from AWF fields for reporting.
+2026-11-28T19:01:43.3680425Z Token usage summary appended to step summary
+2026-11-28T19:01:43.3691802Z Primary model: claude-haiku-5.5
+2026-11-28T19:01:43.3692086Z AI Credits: 1.042115
+2026-11-28T19:01:43.3692467Z Ambient context: 42393

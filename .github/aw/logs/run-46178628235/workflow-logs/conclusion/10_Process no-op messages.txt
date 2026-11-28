@@ -1,0 +1,56 @@
+﻿2026-11-28T19:02:37.6118901Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T19:02:37.6119817Z with:
+2026-11-28T19:02:37.6122770Z   github-token: ***
+2026-11-28T19:02:37.6124444Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_noop_message.cjs'));
+await main();
+
+2026-11-28T19:02:37.6125770Z   debug: false
+2026-11-28T19:02:37.6126024Z   user-agent: actions/github-script
+2026-11-28T19:02:37.6126333Z   result-encoding: json
+2026-11-28T19:02:37.6126583Z   retries: 0
+2026-11-28T19:02:37.6126839Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T19:02:37.6127177Z env:
+2026-11-28T19:02:37.6127400Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:02:37.6128063Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:02:37.6128381Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:02:37.6130207Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:02:37.6134399Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:02:37.6134720Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:02:37.6134994Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:02:37.6135303Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:02:37.6135634Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:02:37.6136893Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-11-28T19:02:37.6138112Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-11-28T19:02:37.6139057Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-11-28T19:02:37.6140470Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:02:37.6140808Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:02:37.6141209Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6fab3a1870538334
+2026-11-28T19:02:37.6141557Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892553101
+2026-11-28T19:02:37.6141914Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-11-28T19:02:37.6142246Z   GH_AW_NOOP_MAX: 2
+2026-11-28T19:02:37.6142508Z   GH_AW_WORKFLOW_NAME: Code Simplifier
+2026-11-28T19:02:37.6143455Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/code-simplifier.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-11-28T19:02:37.6145246Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/code-simplifier.md
+2026-11-28T19:02:37.6145934Z   GH_AW_TRACKER_ID: code-simplifier
+2026-11-28T19:02:37.6146243Z   GH_AW_ENGINE_ID: copilot
+2026-11-28T19:02:37.6146516Z   GH_AW_ENGINE_MODEL: auto
+2026-11-28T19:02:37.6146992Z   GH_AW_RUN_URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235
+2026-11-28T19:02:37.6148142Z   GH_AW_AGENT_CONCLUSION: success
+2026-11-28T19:02:37.6148470Z   GH_AW_NOOP_REPORT_AS_ISSUE: false
+2026-11-28T19:02:37.6148758Z   GH_AW_AIC: 14.12708
+2026-11-28T19:02:37.6149347Z   GH_AW_THREAT_DETECTION_AIC: 1.042115
+2026-11-28T19:02:37.6149674Z   GH_AW_AMBIENT_CONTEXT: 5170
+2026-11-28T19:02:37.6160531Z   GH_AW_WORKFLOW_ID: code-simplifier
+2026-11-28T19:02:37.6160934Z ##[endgroup]
+2026-11-28T19:02:37.7986682Z Agent output content length: 256
+2026-11-28T19:02:37.7994175Z Found 1 noop item(s)
+2026-11-28T19:02:37.8044034Z Successfully processed 1 noop message(s)
+2026-11-28T19:02:37.8384313Z Workflow name: Code Simplifier
+2026-11-28T19:02:37.8387485Z Run URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235
+2026-11-28T19:02:37.8390862Z No-op outcome: reported_no_action
+2026-11-28T19:02:37.8393804Z Report as issue: false
+2026-11-28T19:02:37.8396352Z report-as-issue is disabled (set to false), skipping no-op message posting to issue

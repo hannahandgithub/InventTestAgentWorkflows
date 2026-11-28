@@ -1,0 +1,7 @@
+{"timestamp":"2026-11-28T18:58:07.086Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4998,"used":2,"reset":"2026-11-28T19:57:51.000Z"}
+{"timestamp":"2026-11-28T18:58:10.038Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4997,"used":3,"reset":"2026-11-28T19:57:51.000Z"}
+{"timestamp":"2026-11-28T18:58:10.415Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4996,"used":4,"reset":"2026-11-28T19:57:51.000Z"}
+{"timestamp":"2026-11-28T18:58:10.615Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4995,"used":5,"reset":"2026-11-28T19:57:51.000Z"}
+{"timestamp":"2026-11-28T18:58:10.793Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4994,"used":6,"reset":"2026-11-28T19:57:51.000Z"}
+{"timestamp":"2026-11-28T18:58:10.964Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4993,"used":7,"reset":"2026-11-28T19:57:51.000Z"}
+{"timestamp":"2026-11-28T18:58:11.104Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4992,"used":8,"reset":"2026-11-28T19:57:51.000Z"}

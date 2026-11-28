@@ -1,0 +1,38 @@
+﻿2026-11-28T18:58:11.1325477Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T18:58:11.1327368Z with:
+2026-11-28T18:58:11.1332512Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_version_updates.cjs'));
+await main();
+
+2026-11-28T18:58:11.1347276Z   github-token: ***
+2026-11-28T18:58:11.1348385Z   debug: false
+2026-11-28T18:58:11.1349444Z   user-agent: actions/github-script
+2026-11-28T18:58:11.1350761Z   result-encoding: json
+2026-11-28T18:58:11.1351844Z   retries: 0
+2026-11-28T18:58:11.1352947Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T18:58:11.1354559Z env:
+2026-11-28T18:58:11.1355571Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:11.1356841Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:11.1358162Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:11.1362044Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:11.1366066Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:11.1367302Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:11.1368501Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:11.1369836Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:11.1371300Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:11.1372739Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:11.1374157Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:11.1375522Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:11.1377161Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:11.1378620Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:11.1379986Z   GH_AW_COMPILED_VERSION: v1.2.2
+2026-11-28T18:58:11.1381221Z   GH_AW_HAS_SAFE_OUTPUTS: true
+2026-11-28T18:58:11.1382478Z   GH_AW_BLOCKED_VERSION_REPORT_AS_ISSUE: true
+2026-11-28T18:58:11.1384008Z   GH_AW_WORKFLOW_NAME: Code Simplifier
+2026-11-28T18:58:11.1385328Z ##[endgroup]
+2026-11-28T18:58:11.2844519Z Checking compile-agentic version: v1.2.2
+2026-11-28T18:58:11.3016932Z Fetching update configuration from: https://raw.githubusercontent.com/github/gh-aw-actions/main/.github/aw/compat.json
+2026-11-28T18:58:11.4006822Z ✅ Version check passed: v1.2.2

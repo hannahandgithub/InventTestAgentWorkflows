@@ -1,0 +1,21 @@
+﻿2026-11-28T19:02:35.7970877Z ##[group]Run if [ -f /tmp/gh-aw/runtime/aw_info.json ]; then cp /tmp/gh-aw/runtime/aw_info.json /tmp/gh-aw/aw_info.json; fi
+2026-11-28T19:02:35.7971812Z [36;1mif [ -f /tmp/gh-aw/runtime/aw_info.json ]; then cp /tmp/gh-aw/runtime/aw_info.json /tmp/gh-aw/aw_info.json; fi[0m
+2026-11-28T19:02:35.7976445Z shell: /usr/bin/bash -e {0}
+2026-11-28T19:02:35.7976725Z env:
+2026-11-28T19:02:35.7976956Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:02:35.7977245Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:02:35.7977547Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:02:35.7978457Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:02:35.7979804Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:02:35.7980110Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:02:35.7980377Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:02:35.7980685Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:02:35.7981061Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:02:35.7981794Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-11-28T19:02:35.7982912Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-11-28T19:02:35.7983862Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-11-28T19:02:35.7984469Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:02:35.7984799Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:02:35.7985191Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6fab3a1870538334
+2026-11-28T19:02:35.7985533Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892553101
+2026-11-28T19:02:35.7985828Z ##[endgroup]

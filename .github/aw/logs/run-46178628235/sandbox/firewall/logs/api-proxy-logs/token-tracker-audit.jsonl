@@ -1,0 +1,8 @@
+{"ts":1795892390182,"event":"TRACK_START","rid":"ac31792a-bb99-4995-be2a-f31bb9d57eb1","provider":"copilot","path":"/chat/completions","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1795892390649,"event":"TRACK_END","rid":"ac31792a-bb99-4995-be2a-f31bb9d57eb1","result":"ok","streaming":true,"model":"claude-sonnet-5.5","input":447,"output":113,"cache_read":0}
+{"ts":1795892391673,"event":"TRACK_START","rid":"93da4c55-e8f5-4074-901d-c45a4d581c84","provider":"copilot","path":"/chat/completions","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1795892392000,"event":"TRACK_END","rid":"93da4c55-e8f5-4074-901d-c45a4d581c84","result":"ok","streaming":true,"model":"claude-sonnet-5.5","input":2,"output":83,"cache_read":47229}
+{"ts":1795892393177,"event":"TRACK_START","rid":"c3b7068e-097c-4c56-b3d2-b666fbe9f8b7","provider":"copilot","path":"/chat/completions","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1795892393650,"event":"TRACK_END","rid":"c3b7068e-097c-4c56-b3d2-b666fbe9f8b7","result":"ok","streaming":true,"model":"claude-sonnet-5.5","input":2,"output":130,"cache_read":47874}
+{"ts":1795892395941,"event":"TRACK_START","rid":"c176e334-bed9-4359-9c29-5f24520efc97","provider":"copilot","path":"/chat/completions","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1795892395966,"event":"TRACK_END","rid":"c176e334-bed9-4359-9c29-5f24520efc97","result":"ok","streaming":true,"model":"claude-sonnet-5.5","input":2,"output":123,"cache_read":48445}

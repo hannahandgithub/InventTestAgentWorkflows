@@ -1,0 +1,54 @@
+﻿2026-11-28T19:01:43.6560904Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-11-28T19:01:43.6561233Z with:
+2026-11-28T19:01:43.6561410Z   name: detection
+2026-11-28T19:01:43.6562346Z   path: /tmp/gh-aw/threat-detection/detection_result.json
+/tmp/gh-aw/threat-detection/execution.json
+/tmp/gh-aw/threat-detection/detection_usage.json
+/tmp/gh-aw/threat-detection/detection_usage.jsonl
+/tmp/gh-aw/threat-detection/detection_harness_retry.json
+/tmp/gh-aw/threat-detection/sandbox/firewall/logs/
+/tmp/gh-aw/threat-detection/sandbox/firewall/audit/
+
+2026-11-28T19:01:43.6563312Z   if-no-files-found: ignore
+2026-11-28T19:01:43.6563513Z   retention-days: 0
+2026-11-28T19:01:43.6563705Z   compression-level: 6
+2026-11-28T19:01:43.6563884Z   overwrite: false
+2026-11-28T19:01:43.6564283Z   include-hidden-files: false
+2026-11-28T19:01:43.6564490Z   archive: true
+2026-11-28T19:01:43.6564664Z env:
+2026-11-28T19:01:43.6564837Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:01:43.6565048Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:01:43.6565294Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:01:43.6565921Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:01:43.6566521Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:01:43.6566722Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:01:43.6566923Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:01:43.6567140Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:01:43.6567384Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:01:43.6567585Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:01:43.6567822Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:01:43.6568106Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: a771c861a3843d48
+2026-11-28T19:01:43.6568396Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892424665
+2026-11-28T19:01:43.6568659Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-11-28T19:01:43.6568935Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:43.6569187Z   GH_AW_RUNTIME_TMP_ID: 64512:4810694:1001
+2026-11-28T19:01:43.6569423Z   TMPDIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:43.6569744Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-11-28T19:01:43.6570091Z   GH_AW_PRIMARY_MODEL: claude-haiku-5.5
+2026-11-28T19:01:43.6570308Z   GH_AW_AIC: 1.042115
+2026-11-28T19:01:43.6570489Z   GH_AW_AMBIENT_CONTEXT: 42393
+2026-11-28T19:01:43.6570689Z ##[endgroup]
+2026-11-28T19:01:43.7775277Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-11-28T19:01:43.7777410Z The least common ancestor is /tmp/gh-aw/threat-detection. This will be the root directory of the artifact
+2026-11-28T19:01:43.7778181Z With the provided path, there will be 19 files uploaded
+2026-11-28T19:01:43.7780656Z Artifact name is valid!
+2026-11-28T19:01:43.7780953Z Root directory input is valid!
+2026-11-28T19:01:44.2033404Z Uploading artifact: detection.zip
+2026-11-28T19:01:44.2060229Z Beginning upload of artifact content to blob storage
+2026-11-28T19:01:44.7205605Z Uploaded bytes 20397
+2026-11-28T19:01:44.8070774Z Finished uploading artifact content to blob storage!
+2026-11-28T19:01:44.8071464Z SHA256 digest of uploaded artifact is ce8c72eb3c63c9c74b63a48f1e14eca914e780dc26164d62029bd6aa72759fd2
+2026-11-28T19:01:44.8071877Z Finalizing artifact upload
+2026-11-28T19:01:45.3833200Z Artifact detection successfully finalized. Artifact ID 15276459161
+2026-11-28T19:01:45.3833795Z Artifact detection has been successfully uploaded! Final size is 20397 bytes. Artifact ID is 15276459161
+2026-11-28T19:01:45.3836407Z Artifact download URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235/artifacts/15276459161

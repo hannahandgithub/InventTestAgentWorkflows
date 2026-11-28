@@ -1,0 +1,66 @@
+﻿2026-11-28T18:58:06.3853815Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T18:58:06.3854971Z with:
+2026-11-28T18:58:06.3858189Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_aw_info.cjs'));
+await main(core, context);
+
+2026-11-28T18:58:06.3864231Z   github-token: ***
+2026-11-28T18:58:06.3864701Z   debug: false
+2026-11-28T18:58:06.3865143Z   user-agent: actions/github-script
+2026-11-28T18:58:06.3865724Z   result-encoding: json
+2026-11-28T18:58:06.3866172Z   retries: 0
+2026-11-28T18:58:06.3866629Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T18:58:06.3867194Z env:
+2026-11-28T18:58:06.3867596Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:06.3868102Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:06.3868625Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:06.3870166Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:06.3871820Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:06.3872331Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:06.3872816Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:06.3873363Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:06.3874173Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:06.3874700Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:06.3875212Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:06.3876198Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:06.3876926Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:06.3877540Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:06.3878090Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-11-28T18:58:06.3878604Z   GH_AW_INFO_ENGINE_NAME: GitHub Copilot CLI
+2026-11-28T18:58:06.3879162Z   GH_AW_INFO_MODEL: auto
+2026-11-28T18:58:06.3879617Z   GH_AW_INFO_VERSION: 1.0.103
+2026-11-28T18:58:06.3880109Z   GH_AW_INFO_AGENT_VERSION: 1.0.103
+2026-11-28T18:58:06.3880631Z   GH_AW_INFO_CLI_VERSION: v1.2.2
+2026-11-28T18:58:06.3881158Z   GH_AW_INFO_WORKFLOW_NAME: Code Simplifier
+2026-11-28T18:58:06.3882211Z   GH_AW_INFO_WORKFLOW_ID: hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main
+2026-11-28T18:58:06.3883380Z   GH_AW_INFO_WORKFLOW_SHA: 07f150d2f94b5468beb54e1373bff3b9a9eb2598
+2026-11-28T18:58:06.3884248Z   GH_AW_INFO_EXPERIMENTAL: false
+2026-11-28T18:58:06.3884783Z   GH_AW_INFO_SUPPORTS_TOOLS_ALLOWLIST: true
+2026-11-28T18:58:06.3885343Z   GH_AW_INFO_STAGED: false
+2026-11-28T18:58:06.3886008Z   GH_AW_INFO_ALLOWED_DOMAINS: ["defaults","dotnet","node","python","rust","java"]
+2026-11-28T18:58:06.3886758Z   GH_AW_INFO_FIREWALL_ENABLED: true
+2026-11-28T18:58:06.3887279Z   GH_AW_INFO_AWF_VERSION: v0.29.11
+2026-11-28T18:58:06.3887792Z   GH_AW_INFO_AWMG_VERSION: 
+2026-11-28T18:58:06.3888277Z   GH_AW_INFO_FIREWALL_TYPE: squid
+2026-11-28T18:58:06.3888768Z   GH_AW_INFO_AGENT_RUNTIME: 
+2026-11-28T18:58:06.3889274Z   GH_AW_INFO_ENGINE_HARNESS: copilot-cli
+2026-11-28T18:58:06.3890213Z   GH_AW_INFO_MODEL_CONFIG: {"routing":{"enabled":false},"models":{"allowed":[],"blocked":[]},"max_ai_credits_source":"default"}
+2026-11-28T18:58:06.3891179Z   GH_AW_INFO_MAX_AI_CREDITS: 1000
+2026-11-28T18:58:06.3892157Z   GH_AW_INFO_FRONTMATTER_SOURCE: githubnext/agentics/workflows/code-simplifier.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-11-28T18:58:06.3893166Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-11-28T18:58:06.3893667Z   GH_AW_COMPILED_STRICT: true
+2026-11-28T18:58:06.3894310Z ##[endgroup]
+2026-11-28T18:58:07.1124958Z Starting context variable validation...
+2026-11-28T18:58:07.1136431Z ✓ github.event.repository.id is valid: 1472951467
+2026-11-28T18:58:07.1137887Z ✓ github.event.sender.id is valid: 78477587
+2026-11-28T18:58:07.1138736Z Validated 2 context variables
+2026-11-28T18:58:07.1139330Z ✅ All context variables validated successfully
+2026-11-28T18:58:07.1140026Z Lockdown mode not explicitly enabled, skipping validation
+2026-11-28T18:58:07.1140684Z Repository visibility: unknown
+2026-11-28T18:58:07.1141210Z Compiled with strict mode: true
+2026-11-28T18:58:07.1141813Z Generated merged models.json at: /tmp/gh-aw/models.json
+2026-11-28T18:58:07.1142678Z Generated aw_info.json at: /tmp/gh-aw/aw_info.json
+2026-11-28T18:58:07.1143311Z Generated workflow overview in step summary

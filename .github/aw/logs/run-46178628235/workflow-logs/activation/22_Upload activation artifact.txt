@@ -1,0 +1,53 @@
+﻿2026-11-28T18:58:13.8324974Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-11-28T18:58:13.8326670Z with:
+2026-11-28T18:58:13.8327558Z   name: activation
+2026-11-28T18:58:13.8328721Z   include-hidden-files: true
+2026-11-28T18:58:13.8335459Z   path: /tmp/gh-aw/aw_info.json
+/tmp/gh-aw/models.json
+/tmp/gh-aw/aw-prompts/prompt.txt
+/tmp/gh-aw/aw-prompts/system.txt
+/tmp/gh-aw/aw-prompts/user.txt
+/tmp/gh-aw/aw-prompts/prompt-template.txt
+/tmp/gh-aw/aw-prompts/prompt-import-tree.json
+/tmp/gh-aw/aw-prompts/prompt-literal-values.json
+/tmp/gh-aw/github_rate_limits.jsonl
+/tmp/gh-aw/base
+/tmp/gh-aw/.github/agents
+/tmp/gh-aw/.github/skills
+/tmp/gh-aw/skill_inventory.json
+
+2026-11-28T18:58:13.8342473Z   if-no-files-found: ignore
+2026-11-28T18:58:13.8349495Z   retention-days: 1
+2026-11-28T18:58:13.8350540Z   compression-level: 6
+2026-11-28T18:58:13.8351556Z   overwrite: false
+2026-11-28T18:58:13.8352616Z   archive: true
+2026-11-28T18:58:13.8353523Z env:
+2026-11-28T18:58:13.8354635Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:13.8355820Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:13.8356981Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:13.8360149Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:13.8363335Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:13.8364604Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:13.8365673Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:13.8366841Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:13.8368126Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:13.8369234Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:13.8370361Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:13.8371590Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:13.8373035Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:13.8374517Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:13.8375707Z ##[endgroup]
+2026-11-28T18:58:14.0421232Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-11-28T18:58:14.0448070Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-11-28T18:58:14.0451050Z With the provided path, there will be 11 files uploaded
+2026-11-28T18:58:14.0463030Z Artifact name is valid!
+2026-11-28T18:58:14.0464345Z Root directory input is valid!
+2026-11-28T18:58:14.4002460Z Uploading artifact: activation.zip
+2026-11-28T18:58:14.4048322Z Beginning upload of artifact content to blob storage
+2026-11-28T18:58:14.9020543Z Uploaded bytes 132128
+2026-11-28T18:58:14.9587344Z Finished uploading artifact content to blob storage!
+2026-11-28T18:58:14.9595181Z SHA256 digest of uploaded artifact is 5465758754be7f7227da04ca96f9d82dff655477d41383b17a8b4168c20ee44e
+2026-11-28T18:58:14.9600331Z Finalizing artifact upload
+2026-11-28T18:58:15.4416275Z Artifact activation successfully finalized. Artifact ID 15276013683
+2026-11-28T18:58:15.4420627Z Artifact activation has been successfully uploaded! Final size is 132128 bytes. Artifact ID is 15276013683
+2026-11-28T18:58:15.4429544Z Artifact download URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235/artifacts/15276013683

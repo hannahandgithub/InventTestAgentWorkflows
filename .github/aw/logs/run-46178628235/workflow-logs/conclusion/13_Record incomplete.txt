@@ -1,0 +1,42 @@
+﻿2026-11-28T19:02:38.2817548Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T19:02:38.2818024Z with:
+2026-11-28T19:02:38.2821019Z   github-token: ***
+2026-11-28T19:02:38.2822313Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'report_incomplete_handler.cjs'));
+await main();
+
+2026-11-28T19:02:38.2823738Z   debug: false
+2026-11-28T19:02:38.2823989Z   user-agent: actions/github-script
+2026-11-28T19:02:38.2824306Z   result-encoding: json
+2026-11-28T19:02:38.2824550Z   retries: 0
+2026-11-28T19:02:38.2824808Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T19:02:38.2825125Z env:
+2026-11-28T19:02:38.2825345Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:02:38.2825632Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:02:38.2825935Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:02:38.2826872Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:02:38.2828843Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:02:38.2829491Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:02:38.2829792Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:02:38.2830110Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:02:38.2830446Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:02:38.2831281Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-11-28T19:02:38.2832417Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-11-28T19:02:38.2833371Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-11-28T19:02:38.2834000Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:02:38.2835191Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:02:38.2835645Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6fab3a1870538334
+2026-11-28T19:02:38.2836006Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892553101
+2026-11-28T19:02:38.2836370Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-11-28T19:02:38.2836729Z   GH_AW_REPORT_INCOMPLETE_CREATE_ISSUE: true
+2026-11-28T19:02:38.2837159Z   GH_AW_WORKFLOW_NAME: Code Simplifier
+2026-11-28T19:02:38.2837729Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/code-simplifier.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-11-28T19:02:38.2838697Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/code-simplifier.md
+2026-11-28T19:02:38.2839585Z   GH_AW_TRACKER_ID: code-simplifier
+2026-11-28T19:02:38.2839893Z   GH_AW_ENGINE_ID: copilot
+2026-11-28T19:02:38.2840164Z   GH_AW_ENGINE_MODEL: auto
+2026-11-28T19:02:38.2840414Z ##[endgroup]
+2026-11-28T19:02:38.4163410Z Max count: unlimited

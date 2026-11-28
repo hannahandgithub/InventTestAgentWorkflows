@@ -1,0 +1,48 @@
+﻿2026-11-28T18:58:09.3756937Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T18:58:09.3757884Z with:
+2026-11-28T18:58:09.3759911Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_workflow_timestamp_api.cjs'));
+await main();
+
+2026-11-28T18:58:09.3766463Z   github-token: ***
+2026-11-28T18:58:09.3766939Z   debug: false
+2026-11-28T18:58:09.3767382Z   user-agent: actions/github-script
+2026-11-28T18:58:09.3767912Z   result-encoding: json
+2026-11-28T18:58:09.3768362Z   retries: 0
+2026-11-28T18:58:09.3768815Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T18:58:09.3769376Z env:
+2026-11-28T18:58:09.3769774Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:09.3770275Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:09.3770795Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:09.3772352Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:09.3773828Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:09.3775095Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:09.3775590Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:09.3776112Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:09.3776702Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:09.3777189Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:09.3777690Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:09.3778246Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:09.3778916Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:09.3779509Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:09.3780159Z   GH_AW_WORKFLOW_FILE: code-simplifier.lock.yml
+2026-11-28T18:58:09.3781281Z   GH_AW_CONTEXT_WORKFLOW_REF: hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main
+2026-11-28T18:58:09.3782346Z ##[endgroup]
+2026-11-28T18:58:09.5241450Z Checking for stale lock file using frontmatter hash:
+2026-11-28T18:58:09.5245908Z   Source: .github/workflows/code-simplifier.md
+2026-11-28T18:58:09.5247502Z   Lock file: .github/workflows/code-simplifier.lock.yml
+2026-11-28T18:58:09.5250047Z Using immutable workflow revision from GITHUB_WORKFLOW_SHA: 07f150d2f94b5468beb54e1373bff3b9a9eb2598
+2026-11-28T18:58:09.5251995Z Env workflow ref already identifies this workflow, skipping referenced_workflows API lookup
+2026-11-28T18:58:09.5254422Z GITHUB_WORKFLOW_REF: hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main
+2026-11-28T18:58:09.5256965Z GH_AW_CONTEXT_WORKFLOW_REF: hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main (available as env fallback)
+2026-11-28T18:58:09.5258981Z GITHUB_REPOSITORY: hannahandgithub/InventTestAgentWorkflows
+2026-11-28T18:58:09.5260671Z Resolved source repo: hannahandgithub/InventTestAgentWorkflows @ 07f150d2f94b5468beb54e1373bff3b9a9eb2598
+2026-11-28T18:58:09.5265280Z Same-repo invocation: checking out hannahandgithub/InventTestAgentWorkflows @ 07f150d2f94b5468beb54e1373bff3b9a9eb2598
+2026-11-28T18:58:11.1078792Z Frontmatter hash comparison:
+2026-11-28T18:58:11.1080549Z   Lock file hash:    e41defab53b17a8e0b3288cf2bc0c2b1743bb898a1d08725df1aeb5e76689467
+2026-11-28T18:58:11.1082739Z   Recomputed hash:   e41defab53b17a8e0b3288cf2bc0c2b1743bb898a1d08725df1aeb5e76689467
+2026-11-28T18:58:11.1095418Z   Status: ✅ Hashes match
+2026-11-28T18:58:11.1096476Z ✅ Lock file is up to date (hashes match)

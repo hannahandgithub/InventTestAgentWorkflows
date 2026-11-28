@@ -1,0 +1,123 @@
+﻿2026-11-28T19:02:38.4329580Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T19:02:38.4330093Z with:
+2026-11-28T19:02:38.4332700Z   github-token: ***
+2026-11-28T19:02:38.4333973Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_agent_failure.cjs'));
+await main();
+
+2026-11-28T19:02:38.4335445Z   debug: false
+2026-11-28T19:02:38.4335702Z   user-agent: actions/github-script
+2026-11-28T19:02:38.4336009Z   result-encoding: json
+2026-11-28T19:02:38.4336251Z   retries: 0
+2026-11-28T19:02:38.4336517Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T19:02:38.4336837Z env:
+2026-11-28T19:02:38.4337067Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:02:38.4337359Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:02:38.4337656Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:02:38.4338590Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:02:38.4339760Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:02:38.4340037Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:02:38.4340300Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:02:38.4340615Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:02:38.4340951Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:02:38.4341679Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-11-28T19:02:38.4342770Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-11-28T19:02:38.4343705Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-11-28T19:02:38.4344321Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:02:38.4344651Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:02:38.4345047Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6fab3a1870538334
+2026-11-28T19:02:38.4345392Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892553101
+2026-11-28T19:02:38.4345737Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-11-28T19:02:38.4346081Z   GH_AW_WORKFLOW_NAME: Code Simplifier
+2026-11-28T19:02:38.4346650Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/code-simplifier.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-11-28T19:02:38.4347590Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/code-simplifier.md
+2026-11-28T19:02:38.4348276Z   GH_AW_TRACKER_ID: code-simplifier
+2026-11-28T19:02:38.4348783Z   GH_AW_RUN_URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235
+2026-11-28T19:02:38.4349507Z   GH_AW_AGENT_CONCLUSION: success
+2026-11-28T19:02:38.4349807Z   GH_AW_ACTIVATION_RESULT: success
+2026-11-28T19:02:38.4350113Z   GH_AW_WORKFLOW_ID: code-simplifier
+2026-11-28T19:02:38.4350433Z   GH_AW_ACTION_FAILURE_ISSUE_EXPIRES_HOURS: 0
+2026-11-28T19:02:38.4350756Z   GH_AW_ENGINE_ID: copilot
+2026-11-28T19:02:38.4351027Z   GH_AW_CHECKOUT_PR_SUCCESS: true
+2026-11-28T19:02:38.4351323Z   GH_AW_CHECKOUT_PR_INVALIDATED: false
+2026-11-28T19:02:38.4351626Z   GH_AW_AI_CREDITS_RATE_LIMIT_ERROR: false
+2026-11-28T19:02:38.4351937Z   GH_AW_UNKNOWN_MODEL_AI_CREDITS: false
+2026-11-28T19:02:38.4352230Z   GH_AW_AIC: 14.12708
+2026-11-28T19:02:38.4352483Z   GH_AW_THREAT_DETECTION_AIC: 1.042115
+2026-11-28T19:02:38.4352780Z   GH_AW_DETECTION_JOB_RESULT: success
+2026-11-28T19:02:38.4353066Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-11-28T19:02:38.4353365Z   GH_AW_DEFAULT_CHECKOUT_USES_TRIGGER_REF: true
+2026-11-28T19:02:38.4353690Z   GH_AW_INFERENCE_ACCESS_ERROR: false
+2026-11-28T19:02:38.4354159Z   GH_AW_MCP_POLICY_ERROR: false
+2026-11-28T19:02:38.4354444Z   GH_AW_AGENTIC_ENGINE_TIMEOUT: false
+2026-11-28T19:02:38.4354738Z   GH_AW_MODEL_NOT_SUPPORTED_ERROR: false
+2026-11-28T19:02:38.4355062Z   GH_AW_MODEL_ENDPOINT_MISMATCH_ERROR: false
+2026-11-28T19:02:38.4355383Z   GH_AW_HTTP_400_RESPONSE_ERROR: false
+2026-11-28T19:02:38.4355687Z   GH_AW_MAX_CACHE_MISSES_EXCEEDED: false
+2026-11-28T19:02:38.4355997Z   GH_AW_MISSING_MODEL_PRICING_ERROR: false
+2026-11-28T19:02:38.4356406Z   GH_AW_MISSING_MODEL_PRICING_MODEL_NAME: 
+2026-11-28T19:02:38.4356733Z   GH_AW_SHELL_EXPANSION_GUARD_REJECTED: false
+2026-11-28T19:02:38.4357620Z   GH_AW_ENGINE_API_HOSTS: api.enterprise.githubcopilot.com,api.githubcopilot.com,api.business.githubcopilot.com,api.individual.githubcopilot.com
+2026-11-28T19:02:38.4358424Z   GH_AW_CODE_PUSH_FAILURE_ERRORS: 
+2026-11-28T19:02:38.4358718Z   GH_AW_CODE_PUSH_FAILURE_COUNT: 0
+2026-11-28T19:02:38.4359003Z   GH_AW_LOCKDOWN_CHECK_FAILED: false
+2026-11-28T19:02:38.4359475Z   GH_AW_OAUTH_TOKEN_CHECK_FAILED: false
+2026-11-28T19:02:38.4359782Z   GH_AW_STALE_LOCK_FILE_FAILED: false
+2026-11-28T19:02:38.4360080Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-11-28T19:02:38.4360414Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-11-28T19:02:38.4360758Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_ERROR: 
+2026-11-28T19:02:38.4361059Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-11-28T19:02:38.4361358Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-11-28T19:02:38.4361655Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-11-28T19:02:38.4361973Z   GH_AW_DAILY_AI_CREDITS_CONTINUE_ON_ERROR: false
+2026-11-28T19:02:38.4362304Z   GH_AW_GROUP_REPORTS: false
+2026-11-28T19:02:38.4362582Z   GH_AW_FAILURE_REPORT_AS_ISSUE: true
+2026-11-28T19:02:38.4362905Z   GH_AW_MISSING_TOOL_REPORT_AS_FAILURE: true
+2026-11-28T19:02:38.4363232Z   GH_AW_MISSING_DATA_REPORT_AS_FAILURE: true
+2026-11-28T19:02:38.4363542Z   GH_AW_TIMEOUT_MINUTES: 30
+2026-11-28T19:02:38.4363805Z ##[endgroup]
+2026-11-28T19:02:38.7710000Z [ai-credits] aiCredits source=token_usage value=14.12708
+2026-11-28T19:02:38.7720912Z [ai-credits] maxAICredits source=awf_config value=1000
+2026-11-28T19:02:38.7730396Z [ai-credits] rateLimitSignal source=none
+2026-11-28T19:02:38.7754818Z Agent conclusion: success
+2026-11-28T19:02:38.7757458Z Workflow name: Code Simplifier
+2026-11-28T19:02:38.7760436Z Workflow ID: code-simplifier
+2026-11-28T19:02:38.7762858Z Secret verification result: 
+2026-11-28T19:02:38.7765232Z Engine secret failure message: (none)
+2026-11-28T19:02:38.7767598Z Assignment error count: 0
+2026-11-28T19:02:38.7772007Z Assign copilot failure count: 0
+2026-11-28T19:02:38.7774561Z Skill install failure count: 0
+2026-11-28T19:02:38.7776896Z Create discussion error count: 0
+2026-11-28T19:02:38.7799796Z Code push failure count: 0
+2026-11-28T19:02:38.7800511Z Checkout PR success: true
+2026-11-28T19:02:38.7800913Z AI credits: 14.12708
+2026-11-28T19:02:38.7801274Z Configured max AI credits: 1000
+2026-11-28T19:02:38.7801621Z AI credits rate-limit error: false
+2026-11-28T19:02:38.7802059Z Max AI credits exceeded (harness budget abort): false
+2026-11-28T19:02:38.7802482Z Daily workflow AIC guardrail exceeded: false
+2026-11-28T19:02:38.7802949Z Daily workflow AIC guardrail status: skipped; error detail: (none)
+2026-11-28T19:02:38.7803484Z Daily workflow AIC guardrail continue-on-error (warning mode): false
+2026-11-28T19:02:38.7803932Z Inference access error: false
+2026-11-28T19:02:38.7804249Z MCP policy error: false
+2026-11-28T19:02:38.7804568Z Agentic engine timeout: false
+2026-11-28T19:02:38.7804896Z Model not supported error: false
+2026-11-28T19:02:38.7805229Z HTTP 400 response error: false
+2026-11-28T19:02:38.7805558Z Unknown model AI credits error: false
+2026-11-28T19:02:38.7805974Z Unknown model AI credits sources (audit/output): false/false
+2026-11-28T19:02:38.7806463Z Missing model pricing error: false (model: (unknown))
+2026-11-28T19:02:38.7806862Z Shell expansion guard rejected: false
+2026-11-28T19:02:38.7807210Z Push repo-memory result: 
+2026-11-28T19:02:38.7807675Z App token minting failed (safe_outputs/conclusion/activation): false/false/false
+2026-11-28T19:02:38.7808432Z Lockdown check failed: false
+2026-11-28T19:02:38.7808771Z OAuth token check failed: false
+2026-11-28T19:02:38.7809491Z Stale lock file check failed: false
+2026-11-28T19:02:38.7809834Z Cache memory enabled: false
+2026-11-28T19:02:38.7810158Z Cache memory restored (from restore outputs): false
+2026-11-28T19:02:38.7810522Z Missing tool report-as-failure: true
+2026-11-28T19:02:38.7810988Z Missing data report-as-failure: true
+2026-11-28T19:02:38.7811289Z Agent output content length: 256
+2026-11-28T19:02:38.7811660Z Agent succeeded with only noop outputs - this is not a failure
+2026-11-28T19:02:38.7866054Z Agent job did not fail and no assignment/discussion/code-push/push-repo-memory/app-token/lockdown/oauth-token-check/stale-lock-file/activation/daily-workflow-aic/daily-workflow-aic-accounting/ai-credits/max-ai-credits-exceeded/report-incomplete/cache-miss/missing-tool/missing-data/tool-denials-exceeded/secret-verification errors and has safe outputs (conclusion: success), skipping failure handling

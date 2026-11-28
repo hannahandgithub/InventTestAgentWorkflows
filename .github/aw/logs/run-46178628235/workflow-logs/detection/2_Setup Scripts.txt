@@ -1,0 +1,49 @@
+﻿2026-11-28T19:00:16.0912472Z ##[group]Run github/gh-aw-actions/setup@53d0749e19424a918acd82b4d140264ce48f2f14
+2026-11-28T19:00:16.0913031Z with:
+2026-11-28T19:00:16.0913334Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-11-28T19:00:16.0913640Z   job-name: detection
+2026-11-28T19:00:16.0914189Z   trace-id: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:00:16.0914513Z   parent-span-id: 34c0710ab0b6e9ec
+2026-11-28T19:00:16.0914786Z   safe-output-artifact-client: false
+2026-11-28T19:00:16.0915155Z env:
+2026-11-28T19:00:16.0915415Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:00:16.0915716Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:00:16.0915991Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:00:16.0916646Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:00:16.0917289Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:00:16.0917574Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:00:16.0917886Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:00:16.0918183Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:00:16.0918470Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:00:16.0918738Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:00:16.0919155Z   GH_AW_SETUP_WORKFLOW_NAME: Code Simplifier
+2026-11-28T19:00:16.0919659Z   GH_AW_CURRENT_WORKFLOW_REF: hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main
+2026-11-28T19:00:16.0920154Z   GH_AW_INFO_VERSION: 1.0.103
+2026-11-28T19:00:16.0920418Z   GH_AW_INFO_AWF_VERSION: v0.29.11
+2026-11-28T19:00:16.0920675Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-11-28T19:00:16.0920943Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-11-28T19:00:16.0921201Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-11-28T19:00:16.0921442Z ##[endgroup]
+2026-11-28T19:00:22.6061650Z Successfully copied 795 files to /home/runner/work/_temp/gh-aw/actions
+2026-11-28T19:00:22.6078885Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-11-28T19:00:22.6148199Z curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10
+2026-11-28T19:00:22.6336352Z Node v24.22.3; OpenSSL 3.5.9
+2026-11-28T19:00:23.7730667Z go1.26.11
+2026-11-28T19:00:23.8487692Z /usr/bin/gh: go1.27.4
+2026-11-28T19:00:23.8490078Z gh-aw: unavailable for build-toolchain inspection
+2026-11-28T19:00:23.8490889Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-11-28T19:00:23.8491664Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-11-28T19:00:23.8492268Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-11-28T19:00:23.8493573Z ##[endgroup]
+2026-11-28T19:00:24.2304899Z Successfully copied 119 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-11-28T19:00:24.4092732Z Successfully copied 183 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-11-28T19:00:24.6530213Z [info] [otlp] INPUT_TRACE_ID=e1277b4ffcd8962688ac4752bc1d843f (will reuse activation trace)
+2026-11-28T19:00:24.6531034Z [info] [otlp] INPUT_PARENT_SPAN_ID=34c0710ab0b6e9ec (will parent setup span)
+2026-11-28T19:00:24.6542358Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-11-28T19:00:24.6643474Z [info] [otlp] resolved trace-id=e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:00:24.6644393Z [info] [otlp] trace-id=e1277b4ffcd8962688ac4752bc1d843f written to GITHUB_OUTPUT
+2026-11-28T19:00:24.6645022Z [info] [otlp] span-id=a771c861a3843d48 written to GITHUB_OUTPUT
+2026-11-28T19:00:24.6645488Z [info] [otlp] parent-span-id=34c0710ab0b6e9ec written to GITHUB_OUTPUT
+2026-11-28T19:00:24.6646003Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-11-28T19:00:24.6646441Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-11-28T19:00:24.6646945Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV

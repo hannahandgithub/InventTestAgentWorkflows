@@ -1,0 +1,1 @@
+{"type":"mcp.configuration","timestamp":"2026-11-28T18:59:02.936Z","data":{"servers":[{"serverName":"github","transport":"stdio"},{"serverName":"safeoutputs","transport":"stdio"}]}}

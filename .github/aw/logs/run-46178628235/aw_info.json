@@ -1,0 +1,63 @@
+{
+  "engine_id": "copilot",
+  "engine_name": "GitHub Copilot CLI",
+  "model": "auto",
+  "version": "1.0.103",
+  "agent_version": "1.0.103",
+  "workflow_name": "Code Simplifier",
+  "workflow_id": "hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main",
+  "agent_metadata": {
+    "03cbf8931deff21d5116": {
+      "name": "Agentic Workflows"
+    }
+  },
+  "workflow_call_id": "46178628235-1:hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main",
+  "caller_workflow_ref": "hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main",
+  "experimental": false,
+  "supports_tools_allowlist": true,
+  "cache_memory": false,
+  "run_id": 46178628235,
+  "run_number": 1,
+  "run_attempt": "1",
+  "repository": "hannahandgithub/InventTestAgentWorkflows",
+  "ref": "refs/heads/main",
+  "sha": "07f150d2f94b5468beb54e1373bff3b9a9eb2598",
+  "actor": "hannahandgithub",
+  "event_name": "workflow_dispatch",
+  "target_repo": "",
+  "staged": false,
+  "dry_run": false,
+  "allowed_domains": [
+    "defaults",
+    "dotnet",
+    "node",
+    "python",
+    "rust",
+    "java"
+  ],
+  "firewall_enabled": true,
+  "awf_version": "v0.29.11",
+  "awmg_version": "",
+  "agent_runtime": "",
+  "steps": {
+    "firewall": "squid"
+  },
+  "created_at": "2026-11-28T18:58:07.097Z",
+  "frontmatter_source": "githubnext/agentics/workflows/code-simplifier.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e",
+  "body_modified": false,
+  "cli_version": "v1.2.2",
+  "engine_harness": "copilot-cli",
+  "workflow_ref": "hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main",
+  "server_url": "https://github.com",
+  "model_config": {
+    "routing": {
+      "enabled": false
+    },
+    "models": {
+      "allowed": [],
+      "blocked": []
+    },
+    "max_ai_credits_source": "default",
+    "max_ai_credits": 1000
+  }
+}

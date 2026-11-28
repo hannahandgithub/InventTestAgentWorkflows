@@ -1,0 +1,4 @@
+{"ts":1795892498164,"event":"TRACK_START","rid":"c7a524bd-2799-4b6b-93a8-1d5621227d6b","provider":"copilot","path":"/chat/completions","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1795892498249,"event":"TRACK_END","rid":"c7a524bd-2799-4b6b-93a8-1d5621227d6b","result":"ok","streaming":true,"model":"claude-haiku-5.5","input":40399,"output":186,"cache_read":11512}
+{"ts":1795892500175,"event":"TRACK_START","rid":"d5543950-b787-4950-b84a-67ed683a3e47","provider":"copilot","path":"/chat/completions","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1795892500240,"event":"TRACK_END","rid":"d5543950-b787-4950-b84a-67ed683a3e47","result":"ok","streaming":true,"model":"claude-haiku-5.5","input":2,"output":154,"cache_read":19937}

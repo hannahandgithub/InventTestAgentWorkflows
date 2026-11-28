@@ -1,0 +1,45 @@
+﻿2026-11-28T19:01:01.1419695Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/install_copilot_cli.sh" 1.0.103 --checksums-sha256 26cd3e4b32cde498e4961fb4d48e7b85d7859fc69af1a645a19201fdd577bdb2 --prefer-toolcache --cooldown-days 3
+2026-11-28T19:01:01.1420695Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/install_copilot_cli.sh" 1.0.103 --checksums-sha256 26cd3e4b32cde498e4961fb4d48e7b85d7859fc69af1a645a19201fdd577bdb2 --prefer-toolcache --cooldown-days 3[0m
+2026-11-28T19:01:01.1863114Z shell: /usr/bin/bash -e {0}
+2026-11-28T19:01:01.1863372Z env:
+2026-11-28T19:01:01.1863561Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:01:01.1863768Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:01:01.1864119Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:01:01.1864768Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:01:01.1865587Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:01:01.1865831Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:01:01.1866034Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:01:01.1866251Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:01:01.1866493Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:01:01.1866686Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:01:01.1866924Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:01:01.1867205Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: a771c861a3843d48
+2026-11-28T19:01:01.1867459Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892424665
+2026-11-28T19:01:01.1867711Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-11-28T19:01:01.1867981Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:01.1868268Z   GH_AW_RUNTIME_TMP_ID: 64512:4810694:1001
+2026-11-28T19:01:01.1868538Z   TMPDIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:01.1868761Z   GH_HOST: github.com
+2026-11-28T19:01:01.1870534Z   GITHUB_TOKEN: ***
+2026-11-28T19:01:01.1870730Z   GH_AW_COPILOT_MIN_VERSION: 1.0.35
+2026-11-28T19:01:01.1870932Z ##[endgroup]
+2026-11-28T19:01:01.2087568Z Ensuring correct ownership of /home/runner/.copilot...
+2026-11-28T19:01:01.2218309Z Installing GitHub Copilot CLI version 1.0.103 (os: Linux, arch: x86_64)...
+2026-11-28T19:01:01.2285426Z Using Copilot CLI minimum version from GH_AW_COPILOT_MIN_VERSION: 1.0.35
+2026-11-28T19:01:01.2298327Z Explicit Copilot CLI version argument provided (1.0.103); skipping compat matrix resolution.
+2026-11-28T19:01:01.2302760Z Searching toolcache for GitHub Copilot CLI (requested: 1.0.103, arch: x64, range: 1.0.35..none)...
+2026-11-28T19:01:01.2313197Z   Scanning toolcache root: /opt/hostedtoolcache/copilot-cli
+2026-11-28T19:01:01.2469676Z   Found candidate: /opt/hostedtoolcache/copilot-cli/1.0.103/x64/bin/copilot (version: 1.0.103, arch: x64)
+2026-11-28T19:01:01.2476808Z   Exact version match found: /opt/hostedtoolcache/copilot-cli/1.0.103/x64/bin/copilot
+2026-11-28T19:01:01.5723078Z Using cached GitHub Copilot CLI from /opt/hostedtoolcache/copilot-cli/1.0.103/x64/bin/copilot
+2026-11-28T19:01:01.5724098Z Activating cached Copilot CLI from /opt/hostedtoolcache/copilot-cli/1.0.103/x64/bin/copilot...
+2026-11-28T19:01:01.5724630Z   Prepended /usr/local/bin to PATH
+2026-11-28T19:01:01.5725236Z   Exporting /usr/local/bin to GITHUB_PATH (/home/runner/work/_temp/_runner_file_commands/add_path_afd157dd-6f0a-4711-bdcc-4be07e50a969)
+2026-11-28T19:01:01.5725725Z   Installing wrapper at /usr/local/bin/copilot
+2026-11-28T19:01:01.5933046Z   Wrapper installed at /usr/local/bin/copilot
+2026-11-28T19:01:01.5933461Z Verifying cached Copilot CLI installation...
+2026-11-28T19:01:01.5937310Z   Resolved copilot binary: /usr/local/bin/copilot
+2026-11-28T19:01:01.5937716Z   Canonical install path: /usr/local/bin/copilot
+2026-11-28T19:01:05.4568864Z GitHub Copilot CLI 1.0.103.
+2026-11-28T19:01:05.4569337Z Run 'copilot update' to check for updates.
+2026-11-28T19:01:05.4696665Z ✓ Copilot CLI installation complete (cached)

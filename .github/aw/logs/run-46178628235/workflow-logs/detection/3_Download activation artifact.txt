@@ -1,0 +1,35 @@
+﻿2026-11-28T19:00:24.8436822Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-11-28T19:00:24.8437235Z with:
+2026-11-28T19:00:24.8437465Z   name: activation
+2026-11-28T19:00:24.8437716Z   path: /tmp/gh-aw
+2026-11-28T19:00:24.8437938Z   merge-multiple: false
+2026-11-28T19:00:24.8438328Z   repository: hannahandgithub/InventTestAgentWorkflows
+2026-11-28T19:00:24.8438653Z   run-id: 46178628235
+2026-11-28T19:00:24.8438936Z   skip-decompress: false
+2026-11-28T19:00:24.8439192Z   digest-mismatch: error
+2026-11-28T19:00:24.8439426Z env:
+2026-11-28T19:00:24.8439697Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:00:24.8439960Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:00:24.8440222Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:00:24.8440900Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:00:24.8441557Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:00:24.8442038Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:00:24.8442285Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:00:24.8442572Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:00:24.8442961Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:00:24.8443619Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:00:24.8444250Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:00:24.8444627Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: a771c861a3843d48
+2026-11-28T19:00:24.8444936Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892424665
+2026-11-28T19:00:24.8445197Z ##[endgroup]
+2026-11-28T19:00:25.0176031Z Downloading single artifact
+2026-11-28T19:00:25.3292043Z Preparing to download the following artifacts:
+2026-11-28T19:00:25.3292652Z - activation (ID: 15276013683, Size: 132128, Expected Digest: sha256:5465758754be7f7227da04ca96f9d82dff655477d41383b17a8b4168c20ee44e)
+2026-11-28T19:00:25.8818377Z Redirecting to blob download url: https://productionresultssa9.blob.core.windows.net/actions-results/99c3d978-b6fd-4276-b6e3-723a809dbf4f/workflow-job-run-cd044df4-12e3-5fbc-8ff8-2f86cec679d3/artifacts/b15526c9c0e75acea3d1f8055de216c85f0330baf8604e13d8c6ce90fb90d6d7.zip
+2026-11-28T19:00:25.8819791Z Starting download of artifact to: /tmp/gh-aw
+2026-11-28T19:00:26.2140505Z (node:4526) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-11-28T19:00:26.2141555Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-28T19:00:26.4458042Z SHA256 digest of downloaded artifact is 5465758754be7f7227da04ca96f9d82dff655477d41383b17a8b4168c20ee44e
+2026-11-28T19:00:26.4458730Z Artifact download completed successfully.
+2026-11-28T19:00:26.4459027Z Total of 1 artifact(s) downloaded
+2026-11-28T19:00:26.4460732Z Download artifact has finished successfully

@@ -1,0 +1,54 @@
+﻿2026-11-28T18:59:02.6376090Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T18:59:02.6376422Z with:
+2026-11-28T18:59:02.6377299Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'create_files.cjs'));
+await main();
+
+2026-11-28T18:59:02.6379876Z   github-token: ***
+2026-11-28T18:59:02.6380071Z   debug: false
+2026-11-28T18:59:02.6380260Z   user-agent: actions/github-script
+2026-11-28T18:59:02.6380497Z   result-encoding: json
+2026-11-28T18:59:02.6380684Z   retries: 0
+2026-11-28T18:59:02.6380880Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T18:59:02.6381124Z env:
+2026-11-28T18:59:02.6381304Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:59:02.6381533Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:59:02.6381762Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:59:02.6383185Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:59:02.6384006Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:59:02.6384236Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:59:02.6384436Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:59:02.6384663Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:59:02.6384910Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:59:02.6385120Z   DEFAULT_BRANCH: main
+2026-11-28T18:59:02.6385305Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-11-28T18:59:02.6385502Z   GH_AW_ASSETS_BRANCH: 
+2026-11-28T18:59:02.6385688Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-11-28T18:59:02.6385921Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-11-28T18:59:02.6386179Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-11-28T18:59:02.6386396Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-11-28T18:59:02.6386598Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-11-28T18:59:02.6386822Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-11-28T18:59:02.6387023Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-11-28T18:59:02.6387218Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-11-28T18:59:02.6387419Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-11-28T18:59:02.6387611Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-11-28T18:59:02.6387809Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-11-28T18:59:02.6388006Z   GH_AW_PR_HEAD_REPO: 
+2026-11-28T18:59:02.6388197Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:59:02.6388388Z   GH_AW_TARGET_REPO_SLUG: 
+2026-11-28T18:59:02.6388604Z   GH_AW_WORKFLOW_ID_SANITIZED: codesimplifier
+2026-11-28T18:59:02.6388888Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:59:02.6389176Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e963dc6d608c725a
+2026-11-28T18:59:02.6389429Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892308686
+2026-11-28T18:59:02.6389688Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-L3UeOy
+2026-11-28T18:59:02.6389942Z   GH_AW_RUNTIME_TMP_ID: 66305:8032125:1001
+2026-11-28T18:59:02.6390177Z   TMPDIR: /tmp/gh-aw-runtime-L3UeOy
+2026-11-28T18:59:02.6390418Z   GH_AW_FILE_ROOT: /home/runner/work/_temp/gh-aw
+2026-11-28T18:59:02.6390818Z   GH_AW_FILE_CONFIG: {"files":[{"path":"safeoutputs/config.json","content_env":"GH_AW_SAFE_OUTPUTS_CONFIG"}]}
+2026-11-28T18:59:02.6393799Z   GH_AW_SAFE_OUTPUTS_CONFIG: {"create_pull_request":{"expires":24,"labels":["refactoring","code-quality","automation"],"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md"],"protected_files_policy":"fallback-to-issue","title_prefix":"[code-simplifier] "},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-11-28T18:59:02.6396665Z ##[endgroup]
+2026-11-28T18:59:02.7227925Z Created 1 generated file(s) under /home/runner/work/_temp/gh-aw

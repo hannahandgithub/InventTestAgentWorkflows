@@ -1,0 +1,139 @@
+﻿2026-11-28T19:00:02.3162965Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T19:00:02.3163505Z with:
+2026-11-28T19:00:02.3165040Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'awf_reflect_summary.cjs'));
+await main();
+
+2026-11-28T19:00:02.3169669Z   github-token: ***
+2026-11-28T19:00:02.3169964Z   debug: false
+2026-11-28T19:00:02.3170250Z   user-agent: actions/github-script
+2026-11-28T19:00:02.3170643Z   result-encoding: json
+2026-11-28T19:00:02.3170920Z   retries: 0
+2026-11-28T19:00:02.3171200Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T19:00:02.3171562Z env:
+2026-11-28T19:00:02.3171810Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:00:02.3172101Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:00:02.3172545Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:00:02.3173640Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:00:02.3174662Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:00:02.3174982Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:00:02.3175300Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:00:02.3175654Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:00:02.3176059Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:00:02.3176382Z   DEFAULT_BRANCH: main
+2026-11-28T19:00:02.3176912Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-11-28T19:00:02.3177220Z   GH_AW_ASSETS_BRANCH: 
+2026-11-28T19:00:02.3177509Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-11-28T19:00:02.3177866Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-11-28T19:00:02.3178217Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-11-28T19:00:02.3178432Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-11-28T19:00:02.3178691Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-11-28T19:00:02.3179033Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-11-28T19:00:02.3179361Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-11-28T19:00:02.3179662Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-11-28T19:00:02.3179963Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-11-28T19:00:02.3180273Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-11-28T19:00:02.3180591Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-11-28T19:00:02.3180811Z   GH_AW_PR_HEAD_REPO: 
+2026-11-28T19:00:02.3181095Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:00:02.3181389Z   GH_AW_TARGET_REPO_SLUG: 
+2026-11-28T19:00:02.3181733Z   GH_AW_WORKFLOW_ID_SANITIZED: codesimplifier
+2026-11-28T19:00:02.3182186Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:00:02.3182702Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e963dc6d608c725a
+2026-11-28T19:00:02.3183114Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892308686
+2026-11-28T19:00:02.3183389Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-L3UeOy
+2026-11-28T19:00:02.3183765Z   GH_AW_RUNTIME_TMP_ID: 66305:8032125:1001
+2026-11-28T19:00:02.3184162Z   TMPDIR: /tmp/gh-aw-runtime-L3UeOy
+2026-11-28T19:00:02.3184735Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 51faf9a686b931e821466c1e73b10c87e5a50926362d4144573d0b060bb1fce4
+2026-11-28T19:00:02.3185527Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-11-28T19:00:02.3186094Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-11-28T19:00:02.3186461Z   GH_AW_AIC: 14.12708
+2026-11-28T19:00:02.3186740Z   GH_AW_AMBIENT_CONTEXT: 5170
+2026-11-28T19:00:02.3187058Z   GH_AW_PRIMARY_MODEL: claude-sonnet-5.5
+2026-11-28T19:00:02.3187410Z ##[endgroup]
+2026-11-28T19:00:02.4125168Z <details>
+2026-11-28T19:00:02.4131853Z <summary>AWF API proxy: 1 of 6 providers configured</summary>
+2026-11-28T19:00:02.4132677Z 
+2026-11-28T19:00:02.4132938Z Configured endpoints
+2026-11-28T19:00:02.4133349Z 
+2026-11-28T19:00:02.4133721Z | Provider | Port | Configured | Available models |
+2026-11-28T19:00:02.4134477Z |----------|------|:----------:|-----------------|
+2026-11-28T19:00:02.4135732Z | openai | 10000 | ❌ | — |
+2026-11-28T19:00:02.4136195Z | anthropic | 10001 | ❌ | — |
+2026-11-28T19:00:02.4137116Z | copilot | 10002 | ✅ | claude-haiku-4.5, claude-haiku-5.5, claude-sonnet-5, claude-sonnet-5.5, gpt-3.5-turbo … +35 more |
+2026-11-28T19:00:02.4138019Z | gemini | 10003 | ❌ | — |
+2026-11-28T19:00:02.4138479Z | vertex | 10004 | ❌ | — |
+2026-11-28T19:00:02.4138980Z | foundry | 10005 | ❌ | — |
+2026-11-28T19:00:02.4139385Z 
+2026-11-28T19:00:02.4139669Z Model aliases
+2026-11-28T19:00:02.4139964Z 
+2026-11-28T19:00:02.4140226Z | Alias | Resolution order |
+2026-11-28T19:00:02.4140695Z |-------|------------------|
+2026-11-28T19:00:02.4141355Z | agent | sonnet-6x, gpt-6, gpt-5.4, gpt-5.5, gpt-5.6 … +3 more |
+2026-11-28T19:00:02.4142113Z | antigravity | copilot/antigravity*, google/antigravity*, gemini/antigravity* |
+2026-11-28T19:00:02.4143014Z | any | copilot/*, anthropic/*, openai/*, google/*, gemini/* |
+2026-11-28T19:00:02.4143692Z | auto | copilot/auto, large |
+2026-11-28T19:00:02.4144204Z | claude | agent |
+2026-11-28T19:00:02.4144626Z | codex | agent |
+2026-11-28T19:00:02.4145164Z | coding | copilot/gpt-5*codex*, openai/gpt-5*codex*, gpt-5-codex, kimi |
+2026-11-28T19:00:02.4146106Z | computer-use | copilot/*computer-use*, google/*computer-use*, gemini/*computer-use*, openai/*computer-use* |
+2026-11-28T19:00:02.4146907Z | copilot | agent |
+2026-11-28T19:00:02.4148027Z | deep-research | copilot/deep-research*, copilot/o3-deep-research*, copilot/o4-mini-deep-research*, google/deep-research*, gemini/deep-research* … +2 more |
+2026-11-28T19:00:02.4149223Z | detection | small, copilot/gpt-*-luna, openai/gpt-*-luna, small-agent, agent |
+2026-11-28T19:00:02.4150154Z | evals | copilot/gpt-6-luna-decisions |
+2026-11-28T19:00:02.4150702Z | fable | copilot/*fable*, anthropic/*fable* |
+2026-11-28T19:00:02.4151210Z | gemini | agent |
+2026-11-28T19:00:02.4151821Z | gemini-3-flash | copilot/gemini-3*flash*, google/gemini-3*flash*, gemini/gemini-3*flash* |
+2026-11-28T19:00:02.4152880Z | gemini-3-pro | copilot/gemini-3*pro*, google/gemini-3*pro*, google/nano-banana*, gemini/gemini-3*pro* |
+2026-11-28T19:00:02.4154137Z | gemini-3.1-flash | copilot/gemini-3.1*flash*, google/gemini-3.1*flash*, gemini/gemini-3.1*flash* |
+2026-11-28T19:00:02.4155415Z | gemini-3.1-pro | copilot/gemini-3.1*pro*, google/gemini-3.1*pro*, gemini/gemini-3.1*pro* |
+2026-11-28T19:00:02.4156520Z | gemini-3.5-flash | copilot/gemini-3.5*flash*, google/gemini-3.5*flash*, gemini/gemini-3.5*flash* |
+2026-11-28T19:00:02.4157827Z | gemini-3.6-flash | copilot/gemini-3.6*flash*, google/gemini-3.6*flash*, gemini/gemini-3.6*flash* |
+2026-11-28T19:00:02.4158778Z | gemini-3.7-flash | copilot/gemini-3.7*flash*, google/gemini-3.7*flash*, gemini/gemini-3.7*flash* |
+2026-11-28T19:00:02.4159763Z | gemini-3.8-flash | copilot/gemini-3.8*flash*, google/gemini-3.8*flash*, gemini/gemini-3.8*flash* |
+2026-11-28T19:00:02.4160395Z | gemini-flash | copilot/gemini-*flash*, google/gemini-*flash*, gemini/gemini-*flash* |
+2026-11-28T19:00:02.4160998Z | gemini-flash-lite | copilot/gemini-*flash*lite*, google/gemini-*flash*lite*, gemini/gemini-*flash*lite* |
+2026-11-28T19:00:02.4161563Z | gemini-omni | copilot/gemini-omni*, google/gemini-omni*, gemini/gemini-omni* |
+2026-11-28T19:00:02.4162179Z | gemini-pro | copilot/gemini-*pro*, google/gemini-*pro*, gemini/gemini-*pro* |
+2026-11-28T19:00:02.4162827Z | gemma | copilot/gemma*, google/gemma*, gemini/gemma* |
+2026-11-28T19:00:02.4163279Z | gpt-5 | copilot/gpt-5*, openai/gpt-5* |
+2026-11-28T19:00:02.4163691Z | gpt-5-codex | copilot/gpt-5*codex*, openai/gpt-5*codex* |
+2026-11-28T19:00:02.4164002Z | gpt-5-mini | copilot/gpt-5*mini*, openai/gpt-5*mini* |
+2026-11-28T19:00:02.4164380Z | gpt-5-nano | copilot/gpt-5*nano*, openai/gpt-5*nano* |
+2026-11-28T19:00:02.4164673Z | gpt-5-pro | copilot/gpt-5*pro*, openai/gpt-5*pro* |
+2026-11-28T19:00:02.4164944Z | gpt-5.1 | copilot/gpt-5.1*, openai/gpt-5.1* |
+2026-11-28T19:00:02.4165276Z | gpt-5.2 | copilot/gpt-5.2*, openai/gpt-5.2* |
+2026-11-28T19:00:02.4165518Z | gpt-5.3 | copilot/gpt-5.3*, openai/gpt-5.3* |
+2026-11-28T19:00:02.4166023Z | gpt-5.4 | copilot/gpt-5.4*, openai/gpt-5.4* |
+2026-11-28T19:00:02.4166289Z | gpt-5.5 | copilot/gpt-5.5*, openai/gpt-5.5* |
+2026-11-28T19:00:02.4166535Z | gpt-5.6 | copilot/gpt-5.6*, openai/gpt-5.6* |
+2026-11-28T19:00:02.4166858Z | gpt-6 | copilot/gpt-6*, openai/gpt-6* |
+2026-11-28T19:00:02.4167088Z | grok | copilot/*grok*, openai/*grok* |
+2026-11-28T19:00:02.4167336Z | haiku | copilot/*haiku*, anthropic/*haiku* |
+2026-11-28T19:00:02.4168011Z | image-generation | copilot/gpt-image*, openai/gpt-image*, openai/chatgpt-image*, copilot/gemini-*image*, google/gemini-*image* … +2 more |
+2026-11-28T19:00:02.4168594Z | kimi | copilot/kimi*, openai/kimi* |
+2026-11-28T19:00:02.4168832Z | kiwi | copilot/kiwi*, openai/kiwi* |
+2026-11-28T19:00:02.4169146Z | large | sonnet, gpt-6, gpt-5-pro, gpt-5, gemini-pro |
+2026-11-28T19:00:02.4169453Z | lyria | google/lyria*, gemini/lyria*, copilot/lyria* |
+2026-11-28T19:00:02.4169787Z | mai-code | copilot/MAI-Code*, copilot/mai-code*, openai/MAI-Code* |
+2026-11-28T19:00:02.4170221Z | mini | haiku, gpt-5-mini, gpt-5-nano, gemini-flash-lite |
+2026-11-28T19:00:02.4170583Z | nano-banana | copilot/nano-banana*, google/nano-banana*, gemini/nano-banana* |
+2026-11-28T19:00:02.4171012Z | opus | copilot/*opus*, anthropic/*opus* |
+2026-11-28T19:00:02.4171259Z | opusplan | opus?effort=high |
+2026-11-28T19:00:02.4171579Z | raptor-mini | copilot/raptor*, openai/raptor* |
+2026-11-28T19:00:02.4172004Z | reasoning | copilot/o1*, copilot/o3*, copilot/o4*, openai/o1*, openai/o3* … +1 more |
+2026-11-28T19:00:02.4172656Z | robotics | copilot/*robotics*, google/*robotics*, gemini/*robotics* |
+2026-11-28T19:00:02.4173245Z | small | mini |
+2026-11-28T19:00:02.4173449Z | small-agent | haiku, gpt-5-mini, gemini-flash |
+2026-11-28T19:00:02.4173719Z | sonnet | copilot/*sonnet*, anthropic/*sonnet* |
+2026-11-28T19:00:02.4174340Z | sonnet-6x | copilot/*sonnet-4.5*, copilot/*sonnet-4.6*, copilot/*sonnet-5*, copilot/*sonnet-4-5-*, anthropic/*sonnet-4-5-* … +3 more |
+2026-11-28T19:00:02.4174925Z | summarization | haiku, gpt-5-mini, gemini-flash-lite, mini |
+2026-11-28T19:00:02.4175223Z | veo | google/veo*, gemini/veo* |
+2026-11-28T19:00:02.4175825Z | vision | copilot/gemini-*image*, google/gemini-*image*, gemini/gemini-*image*, copilot/gemini-*flash*, google/gemini-*flash* … +1 more |
+2026-11-28T19:00:02.4176243Z 
+2026-11-28T19:00:02.4176337Z </details>
+2026-11-28T19:00:02.4176438Z 
+2026-11-28T19:00:02.4176533Z AWF reflect summary written to step summary

@@ -1,0 +1,204 @@
+﻿2026-11-28T19:01:43.5581855Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T19:01:43.5582210Z with:
+2026-11-28T19:01:43.5583090Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'render_detection_log.cjs'));
+await main();
+
+2026-11-28T19:01:43.5585811Z   github-token: ***
+2026-11-28T19:01:43.5586002Z   debug: false
+2026-11-28T19:01:43.5586199Z   user-agent: actions/github-script
+2026-11-28T19:01:43.5586427Z   result-encoding: json
+2026-11-28T19:01:43.5586621Z   retries: 0
+2026-11-28T19:01:43.5586818Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T19:01:43.5587066Z env:
+2026-11-28T19:01:43.5587242Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T19:01:43.5587462Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T19:01:43.5587726Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T19:01:43.5588452Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T19:01:43.5589086Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T19:01:43.5589292Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T19:01:43.5589498Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T19:01:43.5589733Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T19:01:43.5589971Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T19:01:43.5590179Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T19:01:43.5590406Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T19:01:43.5590686Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: a771c861a3843d48
+2026-11-28T19:01:43.5590929Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892424665
+2026-11-28T19:01:43.5591185Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-11-28T19:01:43.5591451Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:43.5591716Z   GH_AW_RUNTIME_TMP_ID: 64512:4810694:1001
+2026-11-28T19:01:43.5591984Z   TMPDIR: /tmp/gh-aw-runtime-nNMLtt
+2026-11-28T19:01:43.5592320Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-11-28T19:01:43.5592659Z   GH_AW_PRIMARY_MODEL: claude-haiku-5.5
+2026-11-28T19:01:43.5592880Z   GH_AW_AIC: 1.042115
+2026-11-28T19:01:43.5593059Z   GH_AW_AMBIENT_CONTEXT: 42393
+2026-11-28T19:01:43.5593398Z ##[endgroup]
+2026-11-28T19:01:43.6426667Z ##[group]Detection Log
+2026-11-28T19:01:43.6430916Z ::stop-commands::***
+2026-11-28T19:01:43.6431605Z [INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 10.0.0.2
+2026-11-28T19:01:43.6433261Z [WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+2026-11-28T19:01:43.6434896Z [INFO] Agent timeout set to 10 minutes
+2026-11-28T19:01:43.6435748Z [WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+2026-11-28T19:01:43.6436375Z [WARN]    This may expose sensitive credentials if logs or configs are shared
+2026-11-28T19:01:43.6437066Z [INFO] API proxy enabled: OpenAI=false, Anthropic=false, Copilot=true (github-token), Gemini=false, Vertex=false
+2026-11-28T19:01:43.6437616Z [INFO] Allowed domains: 
+2026-11-28T19:01:43.6438156Z [INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+2026-11-28T19:01:43.6438701Z [INFO] Generating configuration files...
+2026-11-28T19:01:43.6439249Z [INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+2026-11-28T19:01:43.6439829Z [INFO] API proxy will route through Squid to respect domain whitelisting
+2026-11-28T19:01:43.6440229Z [INFO] Starting containers...
+2026-11-28T19:01:43.6440531Z  Network awf-net Creating 
+2026-11-28T19:01:43.6441087Z  Network awf-net Created 
+2026-11-28T19:01:43.6441390Z  Network awf-pja70z_awf-ext Creating 
+2026-11-28T19:01:43.6441707Z  Network awf-pja70z_awf-ext Created 
+2026-11-28T19:01:43.6441988Z  Container awf-squid Creating 
+2026-11-28T19:01:43.6442251Z  Container awf-squid Created 
+2026-11-28T19:01:43.6442566Z  Container awf-api-proxy Creating 
+2026-11-28T19:01:43.6442893Z  Container awf-api-proxy Created 
+2026-11-28T19:01:43.6443222Z  Container awf-agent Creating 
+2026-11-28T19:01:43.6443508Z  Container awf-agent Created 
+2026-11-28T19:01:43.6443790Z  Container awf-squid Starting 
+2026-11-28T19:01:43.6444308Z  Container awf-squid Started 
+2026-11-28T19:01:43.6444586Z  Container awf-squid Waiting 
+2026-11-28T19:01:43.6444848Z  Container awf-squid Healthy 
+2026-11-28T19:01:43.6445132Z  Container awf-api-proxy Starting 
+2026-11-28T19:01:43.6445449Z  Container awf-api-proxy Started 
+2026-11-28T19:01:43.6445748Z  Container awf-api-proxy Waiting 
+2026-11-28T19:01:43.6446037Z  Container awf-squid Waiting 
+2026-11-28T19:01:43.6446297Z  Container awf-squid Healthy 
+2026-11-28T19:01:43.6446575Z  Container awf-api-proxy Healthy 
+2026-11-28T19:01:43.6446864Z  Container awf-agent Starting 
+2026-11-28T19:01:43.6447124Z  Container awf-agent Started 
+2026-11-28T19:01:43.6447446Z [SUCCESS] Containers started successfully
+2026-11-28T19:01:43.6447783Z [INFO] Executing agent command...
+2026-11-28T19:01:43.6448090Z [INFO] Agent timeout: 10 minutes
+2026-11-28T19:01:43.6448466Z [entrypoint] Agentic Workflow Firewall - Agent Container
+2026-11-28T19:01:43.6448875Z [entrypoint] ==================================
+2026-11-28T19:01:43.6449216Z [entrypoint] Configuring DNS...
+2026-11-28T19:01:43.6449666Z [entrypoint] DNS configured with Docker embedded DNS (127.0.0.11) only
+2026-11-28T19:01:43.6450298Z [entrypoint] iptables-init skipped (proxy-based egress): skipping init container wait
+2026-11-28T19:01:43.6450811Z [health-check] API Proxy Pre-flight Check
+2026-11-28T19:01:43.6451214Z [health-check] ==========================================
+2026-11-28T19:01:43.6451691Z [health-check] Checking GitHub Copilot API proxy configuration...
+2026-11-28T19:01:43.6452174Z [health-check] COPILOT_API_URL=http://172.30.0.30:10002
+2026-11-28T19:01:43.6452813Z [health-check] ✓ COPILOT_GITHUB_TOKEN is placeholder value (correct)
+2026-11-28T19:01:43.6453413Z [health-check] ✓ COPILOT_TOKEN is placeholder value (correct)
+2026-11-28T19:01:43.6454730Z [health-check] ✓ COPILOT_PROVIDER_API_KEY is placeholder value (correct)
+2026-11-28T19:01:43.6455458Z [health-check] COPILOT_PROVIDER_BASE_URL=http://172.30.0.30:10002 (offline+BYOK mode)
+2026-11-28T19:01:43.6456179Z [health-check] ✓ COPILOT_PROVIDER_BASE_URL matches COPILOT_API_URL
+2026-11-28T19:01:43.6456706Z [health-check] ✓ Copilot CLI offline+BYOK mode configured
+2026-11-28T19:01:43.6457259Z [health-check] Testing connectivity to GitHub Copilot API proxy at http://172.30.0.30:10002...
+2026-11-28T19:01:43.6457838Z [health-check] ✓ GitHub Copilot API proxy is reachable at http://172.30.0.30:10002
+2026-11-28T19:01:43.6458228Z [health-check] ==========================================
+2026-11-28T19:01:43.6458574Z [health-check] ✓ All API proxy health checks passed
+2026-11-28T19:01:43.6458904Z [health-check] ✓ Credential isolation verified
+2026-11-28T19:01:43.6459204Z [health-check] ✓ Connectivity established
+2026-11-28T19:01:43.6459531Z [health-check] ==========================================
+2026-11-28T19:01:43.6460055Z [entrypoint] Pre-seeding JVM build tool proxy configuration (squid-proxy:3128)...
+2026-11-28T19:01:43.6460591Z [entrypoint] ✓ Created Maven proxy config (/host/home/runner/.m2/settings.xml)
+2026-11-28T19:01:43.6461143Z [entrypoint] ✓ Created Gradle proxy config (/host/home/runner/.gradle/gradle.properties)
+2026-11-28T19:01:43.6461628Z [entrypoint] ✓ Set JAVA_TOOL_OPTIONS with proxy and nonProxyHosts flags
+2026-11-28T19:01:43.6461986Z [entrypoint] Proxy configuration:
+2026-11-28T19:01:43.6462265Z [entrypoint]   HTTP_PROXY=http://172.30.0.10:3128
+2026-11-28T19:01:43.6462765Z [entrypoint]   HTTPS_PROXY=http://172.30.0.10:3128
+2026-11-28T19:01:43.6463030Z [entrypoint] Network information:
+2026-11-28T19:01:43.6463286Z [entrypoint]   IP address: 172.30.0.20 
+2026-11-28T19:01:43.6463594Z [entrypoint]   Hostname: ca228536abd6
+2026-11-28T19:01:43.6463865Z [entrypoint] ==================================
+2026-11-28T19:01:43.6464451Z [entrypoint] Chroot mode enabled - dropping CAP_SYS_CHROOT and CAP_SYS_ADMIN
+2026-11-28T19:01:43.6464861Z [entrypoint] Switching to awfuser (UID: 1001, GID: 1001)
+2026-11-28T19:01:43.6467209Z [entrypoint] Executing command: /bin/bash -c /bin/bash -c 'set +o histexpand; export PATH="${RUNNER_TEMP}/gh-aw/bin:$PATH" && : "${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"; GH_AW_TOOL_CACHE="$RUNNER_TOOL_CACHE"; GH_AW_TOOL_BINS="$(find "$GH_AW_TOOL_CACHE" -maxdepth 5 -type d -name bin 2>/dev/null | tr "\n" ":")"; GH_AW_TOOL_BINS="${GH_AW_TOOL_BINS%:}"; export PATH="$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS"; [ -n "$GOROOT" ] && export PATH="$GOROOT/bin:$PATH" || true; [ -n "$ERLANG_HOME" ] && export PATH="$ERLANG_HOME/bin:$PATH" || true && threat-detect --engine copilot --output /tmp/gh-aw/threat-detection/detection_result.json /tmp/gh-aw/threat-detection-inputs'
+2026-11-28T19:01:43.6469213Z 
+2026-11-28T19:01:43.6469508Z [entrypoint] Chroot mode: running command inside host filesystem (/host)
+2026-11-28T19:01:43.6470120Z [entrypoint] Mounted procfs at /host/proc (nosuid,nodev,noexec,hidepid=2)
+2026-11-28T19:01:43.6470757Z [entrypoint] Bind-mounted container cgroup subtree at /host/sys/fs/cgroup (ro)
+2026-11-28T19:01:43.6471418Z [entrypoint] One-shot token library copied to chroot at /run/awf-lib/one-shot-token.so
+2026-11-28T19:01:43.6472188Z [entrypoint] Chromium/Playwright runtime libraries staged for chroot at /host/run/awf-lib/browser-libs
+2026-11-28T19:01:43.6473030Z [entrypoint] Filtered host CA trust staged at /run/awf-lib/trust/ca-certificates.crt (host store unchanged)
+2026-11-28T19:01:43.6473724Z [entrypoint] DNS configuration created in chroot (/host/etc/resolv.conf)
+2026-11-28T19:01:43.6474469Z [entrypoint] Running as host user: runner (UID: 1001)
+2026-11-28T19:01:43.6475173Z [entrypoint] Chroot working directory: /home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows
+2026-11-28T19:01:43.6475837Z [entrypoint] Using host PATH for chroot
+2026-11-28T19:01:43.6476377Z [entrypoint] Adding JAVA_HOME/bin to PATH: /usr/lib/jvm/temurin-25-jdk-amd64/bin
+2026-11-28T19:01:43.6477156Z [entrypoint] DNS configuration will be removed on exit
+2026-11-28T19:01:43.6477737Z [entrypoint] Transferred /host/tmp/gh-aw ownership to chroot user (1001:1001)
+2026-11-28T19:01:43.6478275Z [entrypoint] Node.js available on PATH: /usr/local/bin/node
+2026-11-28T19:01:43.6478808Z [entrypoint] Unsetting sensitive tokens from parent shell environment...
+2026-11-28T19:01:43.6479324Z [entrypoint] Unset COPILOT_GITHUB_TOKEN from /proc/1/environ
+2026-11-28T19:01:43.6479808Z [entrypoint] Unset COPILOT_PROVIDER_API_KEY from /proc/1/environ
+2026-11-28T19:01:43.6480498Z [threat-detect] run start: version=v0.5.3 engine=copilot model=detection retries=0 max_turns=50 engine_timeout=5m0s
+2026-11-28T19:01:43.6481419Z [threat-detect] artifacts loaded: dir=/tmp/gh-aw/threat-detection-inputs prompt_bytes=26341 agent_output_bytes=256 patch_files=0 all_primary_inputs_missing=false
+2026-11-28T19:01:43.6482032Z [threat-detect] artifact inventory (5 entries):
+2026-11-28T19:01:43.6482388Z [threat-detect]   agent_output.json bytes=256 kind=file consumed=true
+2026-11-28T19:01:43.6482880Z [threat-detect]   aw-prompts/prompt-import-tree.json bytes=28043 kind=file consumed=true
+2026-11-28T19:01:43.6483396Z [threat-detect]   aw-prompts/prompt-template.txt bytes=24120 kind=file consumed=true
+2026-11-28T19:01:43.6483856Z [threat-detect]   aw-prompts/prompt.txt bytes=26341 kind=file consumed=true
+2026-11-28T19:01:43.6484827Z [threat-detect]   aw_info.json bytes=1944 kind=file consumed=true
+2026-11-28T19:01:43.6485837Z [threat-detect] result destinations: output=/tmp/gh-aw/threat-detection/detection_result.json full_output=/tmp/gh-aw/threat-detection/detection_result_full.json
+2026-11-28T19:01:43.6488108Z Prompt context: workflow_name="Code Simplifier" (defaulted=false) workflow_description="Analyzes recently modified code and creates pull requests with simplifications that improve clarity, consistency, and maintainability while preserving functionality" (defaulted=false) custom_prompt_applied=false custom_prompt_source=none custom_prompt_bytes=0
+2026-11-28T19:01:43.6490146Z [threat-detect] prompt built: prompt_bytes=110057 framework_scaffolding_detected=true framework_scaffolding_host_removed=false framework_scaffolding_markers=<safe-output-tools>, <github-context>
+2026-11-28T19:01:43.6491217Z [threat-detect] eligibility: prompt_injection=true secret_leak=true malicious_patch=false
+2026-11-28T19:01:43.6491699Z [threat-detect] detection attempt 1 of 1
+2026-11-28T19:01:43.6492269Z [threat-detect] engine invoke: engine=copilot model="detection" command="node (/usr/local/bin/node)" args=13
+2026-11-28T19:01:43.6494225Z [threat-detect] engine argv: "/home/runner/work/_temp/gh-aw/actions/copilot_harness.cjs" "/usr/local/bin/copilot" "--add-dir" "." "--log-level" "all" "--disable-builtin-mcps" "--no-ask-user" "--allow-all-tools" "--add-dir" "/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows" "--prompt-file" "<prompt-file>"
+2026-11-28T19:01:43.6496030Z [engine] [copilot-harness] starting: command=/usr/local/bin/copilot maxRetries=0 initialDelayMs=5000 backoffMultiplier=2 maxDelayMs=60000 nodeVersion=v24.22.3 platform=linux
+2026-11-28T19:01:43.6496973Z [engine] [copilot-harness] pre-flight: command is accessible and executable: /usr/local/bin/copilot
+2026-11-28T19:01:43.6497965Z [engine] [copilot-harness] resolved --prompt-file: path=/tmp/gh-aw-runtime-nNMLtt/threat-detect-prompt-25269791.txt size=110057B
+2026-11-28T19:01:43.6498837Z [engine] [copilot-harness] prompt file exceeds 100KB; streaming prompt via stdin
+2026-11-28T19:01:43.6499514Z [engine] [copilot-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+2026-11-28T19:01:43.6500174Z [engine] [copilot-harness] awf-reflect: saved 67570B to /tmp/gh-aw/agent/awf-reflect.json
+2026-11-28T19:01:43.6501090Z [engine] [copilot-harness] model resolution: engine=copilot role=main configured=detection resolved=claude-haiku-5.5 provider=copilot status=resolved
+2026-11-28T19:01:43.6501894Z [engine] [copilot-harness] copilot model alias resolution: 'detection' -> 'claude-haiku-5.5'
+2026-11-28T19:01:43.6503027Z [engine] [copilot-harness] auto-configuring COPILOT_PROVIDER_WIRE_API=completions for model claude-haiku-5.5 — source=CLI default
+2026-11-28T19:01:43.6504690Z [engine] [copilot-harness] custom agent endpoint validation skipped: ENOENT: no such file or directory, scandir '/home/runner/work/InventTestAgentWorkflows/InventTestAgentWorkflows/.github/agents'
+2026-11-28T19:01:43.6505555Z [engine] [copilot-harness] inference routing: mode=cli configuredModel="claude-haiku-5.5" endpoint=managed-by-copilot-cli
+2026-11-28T19:01:43.6505954Z [engine] 
+2026-11-28T19:01:43.6506301Z [engine] [gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}
+2026-11-28T19:01:43.6507346Z [engine] [copilot-harness] attempt 1: spawning: /usr/local/bin/copilot --add-dir /tmp/gh-aw/threat-detection-inputs --add-dir /tmp/gh-aw-runtime-nNMLtt --log-level all --disable-builtin-mcps --no-ask-user --allow-all-tools --add-dir /home/runner/work/InventTestAgentWorkf
+2026-11-28T19:01:43.6508210Z [engine] [copilot-harness] attempt 1: process started (pid=1830)
+2026-11-28T19:01:43.6508639Z [engine] ● Read agent output file and reasons path (shell)
+2026-11-28T19:01:43.6509183Z [engine]   │ cat /tmp/gh-aw/threat-detection-inputs/agent_output.json 2>&1 | head -c 6000; echo; echo
+2026-11-28T19:01:43.6509629Z [engine]   │ "REASONS=$THREAT_DETECTION_REASONS_FILE"
+2026-11-28T19:01:43.6509919Z [engine]   └ 2 lines…
+2026-11-28T19:01:43.6510105Z [engine] 
+2026-11-28T19:01:43.6510361Z [engine] ● Record threat detection verdict (shell)
+2026-11-28T19:01:43.6510863Z [engine]   │ threat_detection_result --prompt-injection false --secret-leak false --malicious-patch false
+2026-11-28T19:01:43.6511348Z [engine]   └ 1 line…
+2026-11-28T19:01:43.6511528Z [engine] 
+2026-11-28T19:01:43.6511731Z [threat-detect] attempt 1 outcome=recorded
+2026-11-28T19:01:43.6512216Z [threat-detect] full result written: path=/tmp/gh-aw/threat-detection/detection_result_full.json reasons=0 warnings=0
+2026-11-28T19:01:43.6512689Z THREAT_DETECTION_STATUS: reason=result_recorded exit=0
+2026-11-28T19:01:43.6513086Z [entrypoint] Relaxed /host/tmp/gh-aw group permissions for host-side post-processing
+2026-11-28T19:01:43.6513423Z [INFO] Stopping containers...
+2026-11-28T19:01:43.6513655Z  Container awf-agent Stopping 
+2026-11-28T19:01:43.6513864Z  Container awf-agent Stopped 
+2026-11-28T19:01:43.6514257Z  Container awf-agent Removing 
+2026-11-28T19:01:43.6514464Z  Container awf-agent Removed 
+2026-11-28T19:01:43.6514694Z  Container awf-api-proxy Stopping 
+2026-11-28T19:01:43.6514938Z  Container awf-api-proxy Stopped 
+2026-11-28T19:01:43.6515172Z  Container awf-api-proxy Removing 
+2026-11-28T19:01:43.6515406Z  Container awf-api-proxy Removed 
+2026-11-28T19:01:43.6515633Z  Container awf-squid Stopping 
+2026-11-28T19:01:43.6515835Z  Container awf-squid Stopped 
+2026-11-28T19:01:43.6516051Z  Container awf-squid Removing 
+2026-11-28T19:01:43.6516254Z  Container awf-squid Removed 
+2026-11-28T19:01:43.6516451Z  Network awf-net Removing 
+2026-11-28T19:01:43.6516682Z  Network awf-pja70z_awf-ext Removing 
+2026-11-28T19:01:43.6516908Z  Network awf-net Removed 
+2026-11-28T19:01:43.6517124Z  Network awf-pja70z_awf-ext Removed 
+2026-11-28T19:01:43.6517384Z [SUCCESS] Containers stopped successfully
+2026-11-28T19:01:43.6517763Z [INFO] Agent logs preserved at: /tmp/gh-aw-runtime-nNMLtt/awf-agent-logs-PjA70Z
+2026-11-28T19:01:43.6518204Z [INFO] Agent session state available at: /tmp/gh-aw/sandbox/agent/session-state
+2026-11-28T19:01:43.6518658Z [INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+2026-11-28T19:01:43.6519164Z [INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-11-28T19:01:43.6519647Z [INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+2026-11-28T19:01:43.6520047Z [INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+2026-11-28T19:01:43.6520424Z [INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+2026-11-28T19:01:43.6520809Z [SUCCESS] Command completed successfully
+2026-11-28T19:01:43.6521053Z Process exiting with code: 0
+2026-11-28T19:01:43.6521541Z ::***::
+2026-11-28T19:01:43.6521861Z ##[endgroup]
+2026-11-28T19:01:43.6522153Z Log rendered (11748 bytes): /tmp/gh-aw/threat-detection/detection.log

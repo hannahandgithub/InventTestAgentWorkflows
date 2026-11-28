@@ -1,0 +1,13 @@
+﻿2026-11-28T18:58:15.9114971Z Evaluate and set job outputs
+2026-11-28T18:58:15.9132457Z Set output 'aw_context'
+2026-11-28T18:58:15.9136382Z Set output 'daily_ai_credits_exceeded'
+2026-11-28T18:58:15.9138498Z Set output 'daily_ai_credits_guardrail_status'
+2026-11-28T18:58:15.9140259Z Set output 'engine_id'
+2026-11-28T18:58:15.9141782Z Set output 'lockdown_check_failed'
+2026-11-28T18:58:15.9143411Z Set output 'model'
+2026-11-28T18:58:15.9145288Z Set output 'oauth_token_check_failed'
+2026-11-28T18:58:15.9146990Z Set output 'setup-parent-span-id'
+2026-11-28T18:58:15.9148654Z Set output 'setup-span-id'
+2026-11-28T18:58:15.9150247Z Set output 'setup-trace-id'
+2026-11-28T18:58:15.9151966Z Set output 'stale_lock_file_failed'
+2026-11-28T18:58:15.9154431Z Cleaning up orphan processes

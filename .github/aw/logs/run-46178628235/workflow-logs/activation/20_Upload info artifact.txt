@@ -1,0 +1,38 @@
+﻿2026-11-28T18:58:12.4810924Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-11-28T18:58:12.4812651Z with:
+2026-11-28T18:58:12.4813532Z   name: info
+2026-11-28T18:58:12.4814777Z   path: /tmp/gh-aw/aw_info.json
+2026-11-28T18:58:12.4815906Z   if-no-files-found: ignore
+2026-11-28T18:58:12.4816961Z   retention-days: 0
+2026-11-28T18:58:12.4818131Z   compression-level: 6
+2026-11-28T18:58:12.4819158Z   overwrite: false
+2026-11-28T18:58:12.4820146Z   include-hidden-files: false
+2026-11-28T18:58:12.4821781Z   archive: true
+2026-11-28T18:58:12.4823461Z env:
+2026-11-28T18:58:12.4824692Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:12.4828423Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:12.4829695Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:12.4832875Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:12.5023199Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:12.5024784Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:12.5025888Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:12.5027056Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:12.5028344Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:12.5029461Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:12.5030606Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:12.5031845Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:12.5033320Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:12.5034811Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:12.5036006Z ##[endgroup]
+2026-11-28T18:58:12.6817591Z With the provided path, there will be 1 file uploaded
+2026-11-28T18:58:12.6826677Z Artifact name is valid!
+2026-11-28T18:58:12.6829285Z Root directory input is valid!
+2026-11-28T18:58:13.0089643Z Uploading artifact: info.zip
+2026-11-28T18:58:13.0130265Z Beginning upload of artifact content to blob storage
+2026-11-28T18:58:13.2631751Z Uploaded bytes 885
+2026-11-28T18:58:13.3255564Z Finished uploading artifact content to blob storage!
+2026-11-28T18:58:13.3262405Z SHA256 digest of uploaded artifact is 01803551826709381c17005354beed8c7608b26618ceaab0b895ac5c40c1196c
+2026-11-28T18:58:13.3267512Z Finalizing artifact upload
+2026-11-28T18:58:13.7952321Z Artifact info successfully finalized. Artifact ID 15276782417
+2026-11-28T18:58:13.7954997Z Artifact info has been successfully uploaded! Final size is 885 bytes. Artifact ID is 15276782417
+2026-11-28T18:58:13.7957729Z Artifact download URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235/artifacts/15276782417

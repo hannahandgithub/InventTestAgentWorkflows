@@ -1,0 +1,9 @@
+2026-11-28T18:57:54.4730000Z Evaluating activation.if
+2026-11-28T18:57:54.4730000Z Evaluating: (success() && ((needs.pre_activation.outputs.activated == 'true')))
+2026-11-28T18:57:54.4730000Z Expanded: (true && ('true' == 'true'))
+2026-11-28T18:57:54.4730000Z Result: true
+2026-11-28T18:57:54.4770000Z Requested labels: ubuntu-slim
+2026-11-28T18:57:54.4770000Z Job defined at: hannahandgithub/InventTestAgentWorkflows/.github/workflows/code-simplifier.lock.yml@refs/heads/main
+2026-11-28T18:57:54.4770000Z Waiting for a runner to pick up this job...
+2026-11-28T18:57:54.9510000Z Job is about to start running on the hosted runner: GitHub Actions 1000000026
+2026-11-28T18:57:54.9500000Z Job is waiting for a hosted runner to come online.

@@ -1,0 +1,41 @@
+﻿2026-11-28T18:58:07.3169216Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-11-28T18:58:07.3170042Z with:
+2026-11-28T18:58:07.3173658Z   github-token: ***
+2026-11-28T18:58:07.3177355Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_daily_aic_workflow_guardrail.cjs'));
+await main();
+
+2026-11-28T18:58:07.3179920Z   debug: false
+2026-11-28T18:58:07.3180381Z   user-agent: actions/github-script
+2026-11-28T18:58:07.3180914Z   result-encoding: json
+2026-11-28T18:58:07.3181357Z   retries: 0
+2026-11-28T18:58:07.3181840Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-11-28T18:58:07.3182397Z env:
+2026-11-28T18:58:07.3182797Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-11-28T18:58:07.3183307Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-11-28T18:58:07.3183828Z   OTEL_SERVICE_NAME: gh-aw.code-simplifier
+2026-11-28T18:58:07.3185644Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Code%20Simplifier,gh-aw.repository=hannahandgithub/InventTestAgentWorkflows,gh-aw.run.id=46178628235,github.run_id=46178628235,gh-aw.engine.id=copilot
+2026-11-28T18:58:07.3187107Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-11-28T18:58:07.3187604Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-11-28T18:58:07.3188446Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-11-28T18:58:07.3188997Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-11-28T18:58:07.3189577Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-11-28T18:58:07.3190080Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-11-28T18:58:07.3190591Z   GH_AW_RUNTIME_FEATURES: 
+2026-11-28T18:58:07.3191155Z   GITHUB_AW_OTEL_TRACE_ID: e1277b4ffcd8962688ac4752bc1d843f
+2026-11-28T18:58:07.3192024Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e51709da88d62829
+2026-11-28T18:58:07.3192641Z   GITHUB_AW_OTEL_JOB_START_MS: 1795892286329
+2026-11-28T18:58:07.3193211Z   GH_AW_WORKFLOW_NAME: Code Simplifier
+2026-11-28T18:58:07.3193765Z   GH_AW_WORKFLOW_ID: code-simplifier
+2026-11-28T18:58:07.3194878Z   GH_AW_RUN_URL: https://github.com/hannahandgithub/InventTestAgentWorkflows/actions/runs/46178628235
+2026-11-28T18:58:07.3195771Z   GH_AW_WORKFLOW_DISPATCH_AW_CONTEXT: 
+2026-11-28T18:58:07.3196427Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-11-28T18:58:07.3196933Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-11-28T18:58:07.3200637Z   GH_AW_GITHUB_TOKEN: ***
+2026-11-28T18:58:07.3201114Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-11-28T18:58:07.3201586Z ##[endgroup]
+2026-11-28T18:58:07.4722130Z [daily-workflow-aic] Resolved daily AIC guardrail limits: {"dailyAICThreshold":5000,"perRunMaxAICredits":1000,"perRunFallbackAvailable":true}
+2026-11-28T18:58:07.4737156Z Skipping daily workflow AI Credits guardrail for manual or command-driven runs.

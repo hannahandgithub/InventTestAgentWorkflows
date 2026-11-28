@@ -1,0 +1,6 @@
+﻿2026-11-28T19:01:45.5974180Z Evaluate and set job outputs
+2026-11-28T19:01:45.5979145Z Set output 'aic'
+2026-11-28T19:01:45.5980553Z Set output 'detection_conclusion'
+2026-11-28T19:01:45.5981241Z Set output 'detection_success'
+2026-11-28T19:01:45.5981648Z Set output 'run_detection'
+2026-11-28T19:01:45.5982266Z Cleaning up orphan processes
